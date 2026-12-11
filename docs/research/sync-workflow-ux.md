@@ -40,3 +40,17 @@ still sets a range only above the existing 120 ms threshold and 6px gesture
 threshold. Regression test checks nonmutation and precision controls.
 Manual visual/physical timing validation not done; CI only. No promotion of
 research algorithms and no dependency changes.
+
+## Phrase range editor follow-up
+Precision navigation revision 8a48df7 passed all 11 workflows (CI
+48839660947: 190 Python tests per platform, 12 UI tests, Windows packaging).
+Add cursor capture for each range boundary, draft duration, local validation
+matching server bounds (0 <= start < end <= 600 seconds), reset and seek to
+saved boundaries. Draft inputs do not commit until explicit Apply; unchanged
+Apply is a no-op. Existing waveform drag continues to commit as before.
+Starting repeat playback outside the saved range seeks to its beginning.
+Handled waveform key events no longer propagate into global frame shortcuts;
+focused native buttons retain their keyboard activation. Existing frame-based
+loop remains approximate, not sample-accurate. New browser test covers draft
+nonmutation, validation, persistence, seek and undo. No backend/algorithm
+changes. Hosted CI only, no local device or interactive visual verification.

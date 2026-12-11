@@ -165,3 +165,38 @@ test('waveform zoom and precise navigation do not persist changes to the analysi
   expect(after.revision).toBe(before.revision);expect(after.range).toEqual(before.range);
   expect(after.anchors).toEqual(before.anchors);expect(after.score.score_json).toBe(before.score.score_json);
 });
+
+
+test('phrase range captures cursor boundaries and requires explicit commit',async({page})=>{
+  await page.goto('/');await page.locator('input[type=file]').first().setInputFiles(resolve(folder,'ui-draft.gp'));
+  await expect(page.getByRole('spinbutton',{name:'Лад',exact:true})).toHaveValue('2');
+  await page.locator('input[type=file]').nth(1).setInputFiles(resolve(folder,'ui-audio.wav'));
+  await expect(page.locator('.mediaStrip')).toContainText('ui-audio.wav',{timeout:120000});
+  const pid=await page.evaluate(()=>localStorage.getItem('lastProject'));
+  const before=await (await page.request.get(`/api/v1/projects/${pid}`)).json();
+  const wave=page.getByRole('slider',{name:/Звуковая волна/}),start=page.getByLabel('Начало участка',{exact:true}),end=page.getByLabel('Конец участка',{exact:true});
+  const apply=page.getByRole('button',{name:'Задать',exact:true});
+  await wave.press('Home');await wave.press('Shift+ArrowRight');
+  await page.getByRole('button',{name:'Начало участка по курсору',exact:true}).click();
+  await expect(start).toHaveValue('0.1');
+  await wave.press('Shift+ArrowRight');await wave.press('Shift+ArrowRight');
+  await page.getByRole('button',{name:'Конец участка по курсору',exact:true}).click();
+  await expect(end).toHaveValue('0.3');await expect(page.getByText('Длительность: 0.200 с',{exact:true})).toBeVisible();
+  await end.fill('0.05');await expect(apply).toBeDisabled();
+  await end.fill('601');await expect(apply).toBeDisabled();
+  await end.fill('0.3');await expect(apply).toBeEnabled();
+  const draft=await (await page.request.get(`/api/v1/projects/${pid}`)).json();
+  expect(draft.revision).toBe(before.revision);expect(draft.range).toEqual(before.range);
+  await page.getByRole('button',{name:'Сбросить ввод',exact:true}).click();
+  await expect(start).toHaveValue(String(before.range.start_us/1e6));
+  await expect(end).toHaveValue(String(before.range.end_us/1e6));
+  await start.fill('0.1');await end.fill('0.3');await apply.click();
+  await expect(page.getByText('Границы сохранены. Повтор использует этот участок.',{exact:true})).toBeVisible();
+  const saved=await (await page.request.get(`/api/v1/projects/${pid}`)).json();
+  expect(saved.range).toEqual({start_us:100000,end_us:300000});
+  expect(saved.anchors).toEqual(before.anchors);expect(saved.score.score_json).toBe(before.score.score_json);
+  await page.getByRole('button',{name:'К началу участка',exact:true}).click();await expect(wave).toHaveAttribute('aria-valuenow','0.1');
+  await page.getByRole('button',{name:'К концу участка',exact:true}).click();await expect(wave).toHaveAttribute('aria-valuenow','0.3');
+  await page.getByRole('button',{name:'Отменить',exact:true}).click();
+  await expect(end).toHaveValue(String(before.range.end_us/1e6));
+});
