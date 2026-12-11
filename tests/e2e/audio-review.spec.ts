@@ -86,3 +86,33 @@ test('first attack anchor is reviewed explicitly, keeps GP rhythm and requires f
   await page.getByRole('button',{name:'Отменить',exact:true}).click();
   await expect(page.locator('.anchorList>div')).toHaveCount(0);
 });
+
+
+test('manual anchors can be revisited and invalid points cannot change the project',async({page})=>{
+  await page.goto('/');await page.locator('input[type=file]').first().setInputFiles(resolve(folder,'ui-draft.gp'));
+  await page.locator('input[type=file]').nth(1).setInputFiles(resolve(folder,'ui-audio.wav'));
+  await expect(page.locator('.mediaStrip')).toContainText('ui-audio.wav',{timeout:120000});
+  await page.getByRole('button',{name:'Синхронизация',exact:true}).click();
+  const beat=page.getByLabel('Доля точки'),time=page.getByLabel('Время точки');
+  const add=page.getByRole('button',{name:'Добавить точку',exact:true});
+  await beat.fill('0');await time.fill('0.3');await add.click();
+  await expect(page.locator('.anchorList>div')).toHaveCount(1);
+  await expect(add).toBeDisabled();
+  await beat.fill('3');await time.fill('0.1');await expect(add).toBeDisabled();
+  await expect(page.getByText('Порядок точек противоречит времени записи.',{exact:true})).toBeVisible();
+  await time.fill('1.8');await add.click();await expect(page.locator('.anchorList>div')).toHaveCount(2);
+  await expect(page.getByText('Сохранённые точки: 2',{exact:true})).toBeVisible();
+  await page.getByRole('button',{name:'Перейти к точке 2',exact:true}).click();
+  await expect(page.getByRole('slider',{name:/Звуковая волна/})).toHaveAttribute('aria-valuenow','1.8');
+  const pid=await page.evaluate(()=>localStorage.getItem('lastProject'));
+  const before=await (await page.request.get(`/api/v1/projects/${pid}`)).json();
+  await page.getByRole('button',{name:'Перейти к точке 1',exact:true}).click();
+  await expect(page.getByRole('slider',{name:/Звуковая волна/})).toHaveAttribute('aria-valuenow','0.3');
+  await beat.fill('');await expect(add).toBeDisabled();
+  const after=await (await page.request.get(`/api/v1/projects/${pid}`)).json();
+  expect(after.revision).toBe(before.revision);expect(after.anchors).toEqual(before.anchors);
+  await page.reload();await page.getByRole('button',{name:'Синхронизация',exact:true}).click();
+  await expect(page.locator('.anchorList>div')).toHaveCount(2);
+  await page.getByRole('button',{name:'Отменить',exact:true}).click();
+  await expect(page.locator('.anchorList>div')).toHaveCount(1);
+});

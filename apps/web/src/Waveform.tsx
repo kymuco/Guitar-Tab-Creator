@@ -27,10 +27,19 @@ export function Waveform({asset,project,time,onSeek,onRange}: {asset:Asset|undef
       } else {ctx.fillStyle='#6c7c89';ctx.font='13px sans-serif';ctx.fillText('Добавьте видео или аудио, чтобы увидеть волну',20,h/2);}
       const x0=(project.range.start_us/1e6-offset)/duration*w,x1=(project.range.end_us/1e6-offset)/duration*w;
       ctx.fillStyle='#dca15c20';ctx.fillRect(x0,20,x1-x0,h-20);ctx.strokeStyle='#dca15c80';ctx.strokeRect(x0,20,x1-x0,h-20);
+      if(asset&&duration>0){
+        project.anchors.forEach((anchor,i)=>{
+          const ax=(anchor.time_us/1e6-offset)/duration*w;
+          if(ax<0||ax>w)return;
+          ctx.save();ctx.strokeStyle='#64c8bd';ctx.fillStyle='#64c8bd';ctx.lineWidth=1.5;ctx.setLineDash([4,3]);
+          ctx.beginPath();ctx.moveTo(ax,19);ctx.lineTo(ax,h);ctx.stroke();ctx.setLineDash([]);
+          ctx.font='bold 11px monospace';ctx.fillText(String(i+1),Math.max(2,Math.min(w-16,ax+3)),25);ctx.restore();
+        });
+      }
       const x=(time-offset)/duration*w;ctx.fillStyle='#f5bc72';ctx.fillRect(x-1,0,2,h);
     };
     draw();const observer=new ResizeObserver(draw);if(canvas.current)observer.observe(canvas.current);return()=>observer.disconnect();
-  },[asset,project.range,time,duration,offset]);
+  },[asset,project.range,project.anchors,time,duration,offset]);
   const pointerTime=(e:React.PointerEvent)=>{const r=e.currentTarget.getBoundingClientRect();return Math.max(0,offset+(e.clientX-r.left)/r.width*duration);};
   return <canvas ref={canvas} className="waveform" aria-label="Звуковая волна: клик — переход, протяжка — участок" role="slider"
     aria-valuemin={0} aria-valuemax={duration} aria-valuenow={time} tabIndex={0}
