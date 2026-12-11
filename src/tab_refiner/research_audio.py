@@ -18,7 +18,7 @@ ALGORITHM = "short-window-yin-r1"
 SHORT_WINDOW = 2048
 
 
-def short_window_observations(samples, config, baseline, *, harmonic=False):
+def short_window_frames(samples, config, baseline, *, harmonic=False):
     """Use the same channel, preprocessing, hop, flux and segmenter as baseline.
 
     Supports only unshifted mono-clean 44.1kHz inputs paired with their own
@@ -71,4 +71,9 @@ def short_window_observations(samples, config, baseline, *, harmonic=False):
         candidates.append({"midi": None, "periodicity": 0.0, "score": 0.85 if best < 0.78 else 0.18})
         frames.append({"rms": rms, "candidates": candidates})
     smooth_path(frames)
+    return frames
+
+
+def short_window_observations(samples, config, baseline, *, harmonic=False):
+    frames = short_window_frames(samples, config, baseline, harmonic=harmonic)
     return segment_frames(frames, np.asarray(baseline["flux"]), 0, HOP / RATE * 1e6)
