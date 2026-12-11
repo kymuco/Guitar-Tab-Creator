@@ -39,7 +39,7 @@ def read_notes(document):
         for datum in ann["data"]:
             pitch = datum["value"]
             if isinstance(pitch, bool) or not isinstance(pitch, (int, float)):
-                raise ValueError("unexpected note_midi value")
+                raise TypeError("unexpected note_midi value")
             start, duration = datum["time"], datum["duration"]
             if not all(isfinite(x) for x in (pitch, start, duration)) or start < 0 or duration <= 0:
                 raise ValueError("invalid annotated note")
