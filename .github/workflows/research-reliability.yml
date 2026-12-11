@@ -1,0 +1,39 @@
+name: Evidence reliability research R1
+on:
+  push:
+    branches: [research/joint-inference-v0]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install uv==0.13.13
+      - run: uv sync --locked --python 3.12
+      - run: uv run ruff check src/tab_refiner/evidence_reliability.py src/tab_refiner/research_audio.py tests/unit/test_evidence_reliability.py tests/unit/test_research_audio.py benchmarks/evidence_reliability.py benchmarks/research_audio.py
+      - run: uv run python -m pytest -q tests/unit/test_evidence_reliability.py tests/unit/test_research_audio.py tests/unit/test_joint_inference.py
+      - run: uv run python -m benchmarks.evidence_reliability --output artifacts/research/reliability.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evidence-reliability-r1
+          path: artifacts/research/reliability.json
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install uv==0.13.13
+      - run: uv sync --locked --python 3.12
+      - run: uv run python -m benchmarks.research_audio --output artifacts/research/audio-r1.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audio-r1
+          path: artifacts/research/audio-r1.json
