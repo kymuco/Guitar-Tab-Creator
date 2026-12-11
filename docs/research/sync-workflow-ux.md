@@ -15,3 +15,15 @@ checks. Existing undo and reopen retained. UI regression added to existing
 audio-review Playwright suite. Verification via existing hosted CI; no local
 PC or interactive Playwright MCP/Serena/DevTools available. Not full stage
 6.12 acceptance. No claim of measured user efficiency.
+
+## Follow-up: edit existing anchor time
+Previous CI 48836838411: 190 Python tests passed on both platforms; Linux
+browser suite 10/11, new scenario timed out awaiting audio. Its setup lacked
+the GP-ready assertion used by preceding tests; fixed that suspected race.
+Windows matrix job was cancelled after Linux failure. This is not yet a
+verified explanation until a successful rerun.
+Editing preserves the existing rational beat exactly, changes only time with
+one sync command and one undo entry; duplicate/nonmonotone validation excludes
+the edited anchor. Cancel performs no write. Edit mode is scoped to project
+and revision and resets when selecting another note. New assertions cover
+invalid time, cancel, edit persistence, unchanged GP payload and undo.

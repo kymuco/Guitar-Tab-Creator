@@ -90,6 +90,7 @@ test('first attack anchor is reviewed explicitly, keeps GP rhythm and requires f
 
 test('manual anchors can be revisited and invalid points cannot change the project',async({page})=>{
   await page.goto('/');await page.locator('input[type=file]').first().setInputFiles(resolve(folder,'ui-draft.gp'));
+  await expect(page.getByRole('spinbutton',{name:'Лад',exact:true})).toHaveValue('2');
   await page.locator('input[type=file]').nth(1).setInputFiles(resolve(folder,'ui-audio.wav'));
   await expect(page.locator('.mediaStrip')).toContainText('ui-audio.wav',{timeout:120000});
   await page.getByRole('button',{name:'Синхронизация',exact:true}).click();
@@ -111,8 +112,26 @@ test('manual anchors can be revisited and invalid points cannot change the proje
   await beat.fill('');await expect(add).toBeDisabled();
   const after=await (await page.request.get(`/api/v1/projects/${pid}`)).json();
   expect(after.revision).toBe(before.revision);expect(after.anchors).toEqual(before.anchors);
+  await page.getByRole('button',{name:'Редактировать точку 2',exact:true}).click();
+  const save=page.getByRole('button',{name:'Сохранить время точки',exact:true});
+  await expect(beat).toHaveAttribute('readonly','');
+  await expect(save).toBeDisabled();
+  await time.fill('0.2');await expect(save).toBeDisabled();
+  await time.fill('1.6');await expect(save).toBeEnabled();
+  await page.getByRole('button',{name:'Отменить редактирование',exact:true}).click();
+  const cancelled=await (await page.request.get(`/api/v1/projects/${pid}`)).json();
+  expect(cancelled.revision).toBe(after.revision);expect(cancelled.anchors).toEqual(after.anchors);
+  await page.getByRole('button',{name:'Редактировать точку 2',exact:true}).click();
+  await time.fill('1.6');await save.click();
+  await expect(page.locator('.anchorList>div').nth(1)).toContainText('1.600');
+  const edited=await (await page.request.get(`/api/v1/projects/${pid}`)).json();
+  expect(edited.anchors).toEqual([after.anchors[0],{...after.anchors[1],time_us:1600000}]);
+  expect(edited.score.score_json).toBe(after.score.score_json);
   await page.reload();await page.getByRole('button',{name:'Синхронизация',exact:true}).click();
   await expect(page.locator('.anchorList>div')).toHaveCount(2);
+  await expect(page.locator('.anchorList>div').nth(1)).toContainText('1.600');
+  await page.getByRole('button',{name:'Отменить',exact:true}).click();
+  await expect(page.locator('.anchorList>div').nth(1)).toContainText('1.800');
   await page.getByRole('button',{name:'Отменить',exact:true}).click();
   await expect(page.locator('.anchorList>div')).toHaveCount(1);
 });
