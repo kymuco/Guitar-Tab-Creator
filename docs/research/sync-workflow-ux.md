@@ -69,3 +69,19 @@ not distinct notes or calibrated correctness. No automatic acceptance, new
 scoring, or backend changes. Existing explicit fingering and stale gates
 unchanged. Extended existing browser regression for filtering and decision
 counts. No interactive visual test; hosted CI only.
+
+## Focused review navigator follow-up
+Smart Review revision 19e45ad passed all 11 workflows (CI 48842368098:
+190 Python tests per platform, 13 browser tests, Windows packaging smoke).
+Optional one-at-a-time mode preserves the default list and existing manual
+review gates. Previous/next traverse the currently filtered proposals;
+filter changes reset the cursor; analysis IDs scope the selected proposal.
+When the selected item disappears after review, use its prior index clamped
+to remaining proposals. Navigation seeks explicitly; the context control
+seeks up to 250 ms before the proposal but not before the nonnegative
+analysis start when that precedes the proposal. It does not start playback,
+change the range, or apply edits. The user uses the existing transport.
+Added a real-analysis smoke assertion and a separate read-only mocked
+multi-proposal browser scenario for deterministic navigation, filtering,
+empty boundaries and project nonmutation. Mock is UI evidence only, not
+accuracy evidence. No backend or dependency changes. Hosted CI only.
