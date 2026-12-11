@@ -54,3 +54,18 @@ focused native buttons retain their keyboard activation. Existing frame-based
 loop remains approximate, not sample-accurate. New browser test covers draft
 nonmutation, validation, persistence, seek and undo. No backend/algorithm
 changes. Hosted CI only, no local device or interactive visual verification.
+
+## Smart review overview follow-up
+Prior CI 48841353091: 190 Python checks passed per OS; new range scenario
+passed, existing workstation test failed strict locator matching because
+capture button aria-labels duplicated prefixes of existing input labels.
+Renamed button accessible names, retained original test unchanged and updated
+only the new test to select the renamed controls. Windows was cancelled by
+matrix fail-fast. Full verification remains required.
+Review overview presents actionable, blocked and decided pending/decision
+counts, explicit stale warning, clickable filters, visible count, empty state,
+original string/fret, and blocked explanation. Counts are proposal records,
+not distinct notes or calibrated correctness. No automatic acceptance, new
+scoring, or backend changes. Existing explicit fingering and stale gates
+unchanged. Extended existing browser regression for filtering and decision
+counts. No interactive visual test; hosted CI only.
