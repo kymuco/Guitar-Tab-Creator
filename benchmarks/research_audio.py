@@ -9,7 +9,8 @@ from time import perf_counter
 import numpy as np
 
 from benchmarks.egset12 import FILES, fetch, metrics, pcm, read_notes
-from tab_refiner.audio import ALGORITHM as BASELINE, AudioConfig, extract_features, midi_frequency
+from tab_refiner.audio import ALGORITHM as BASELINE
+from tab_refiner.audio import AudioConfig, extract_features, midi_frequency
 from tab_refiner.research_audio import ALGORITHM, short_window_observations
 
 SEEDS = (61301, 61302, 61303)
