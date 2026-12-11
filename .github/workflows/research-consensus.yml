@@ -2,6 +2,12 @@ name: Correction consensus research R5
 on:
   push:
     branches: [research/joint-inference-v0]
+  pull_request:
+    paths:
+      - 'src/tab_refiner/research_consensus.py'
+      - 'benchmarks/consensus_r5.py'
+      - 'tests/unit/test_research_consensus.py'
+      - '.github/workflows/research-consensus.yml'
 permissions:
   contents: read
 jobs:
@@ -15,4 +21,21 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install uv==0.13.13
       - run: uv sync --locked --python 3.12
-      - run: uv run python -m pytest -q tests/unit/test_research_consensus.py
+      - run: uv run ruff check src/tab_refiner/research_consensus.py benchmarks/consensus_r5.py tests/unit/test_research_consensus.py
+      - run: uv run python -m pytest -q tests/unit/test_research_consensus.py tests/unit/test_draft_correction_r4.py tests/unit/test_heldout_r3.py tests/unit/test_adaptive_resolution.py tests/unit/test_research_audio.py tests/unit/test_evidence_reliability.py tests/unit/test_joint_inference.py
+  evaluate:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install uv==0.13.13
+      - run: uv sync --locked --python 3.12
+      - run: uv run python -m benchmarks.consensus_r5 --output artifacts/research/consensus-r5.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: consensus-r5
+          path: artifacts/research/consensus-r5.json
