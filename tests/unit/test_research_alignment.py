@@ -57,9 +57,22 @@ def test_anchored_or_non_order_inputs_rejected():
 
 
 def test_rank_regularization_prefers_corresponding_order():
-    # Unregularized global cost is tied: a single 60 can match either written 60.
+    # Exact pitch and rank agreement should preserve the diagonal path.
     groups = [group(60, 0), group(62, 1), group(60, 2)]
     observations = [obs(60, 0), obs(62, 1), obs(60, 2)]
     path, _ = align_full_phrase(groups, observations, {"anchors": []}, AudioConfig(), Event(),
                                rank_weight=0.45)
     assert path == [(0, [0]), (1, [1]), (2, [2])]
+
+
+def test_partial_phrase_counterexample_must_not_be_promoted():
+    from tab_refiner.alignment import align_sequence
+
+    groups = [group(m, i) for i, m in enumerate([60, 62, 64])]
+    observations = [obs(m, i) for i, m in enumerate([60, 62, 64, 60, 62, 64])]
+    state, config = {"anchors": []}, AudioConfig()
+    old, _ = align_sequence(groups, observations, state, config, Event())
+    new, _ = align_full_phrase(groups, observations, state, config, Event(), rank_weight=0.45)
+    assert [js[0] for i, js in old if i is not None] == [0, 1, 2]
+    # The wrong full-coverage assumption can scatter a partial draft across repeats.
+    assert [js[0] for i, js in new if i is not None] != [0, 1, 2]
