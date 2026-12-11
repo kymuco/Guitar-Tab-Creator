@@ -2,6 +2,11 @@ name: Frozen heldout research R3
 on:
   push:
     branches: [research/joint-inference-v0]
+  pull_request:
+    paths:
+      - 'benchmarks/heldout_r3.py'
+      - 'tests/unit/test_heldout_r3.py'
+      - '.github/workflows/research-heldout.yml'
 permissions:
   contents: read
 jobs:
@@ -15,4 +20,51 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install uv==0.13.13
       - run: uv sync --locked --python 3.12
-      - run: uv run python -m pytest -q tests/unit/test_heldout_r3.py
+      - run: uv run ruff check benchmarks/heldout_r3.py tests/unit/test_heldout_r3.py
+      - run: uv run python -m pytest -q tests/unit/test_heldout_r3.py tests/unit/test_adaptive_resolution.py tests/unit/test_research_audio.py tests/unit/test_evidence_reliability.py tests/unit/test_joint_inference.py
+  evaluate:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - shard: a
+            tracks: '02 03 04'
+          - shard: b
+            tracks: '05 07 08'
+          - shard: c
+            tracks: '09 10 11'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install uv==0.13.13
+      - run: uv sync --locked --python 3.12
+      - run: uv run python -m benchmarks.heldout_r3 --tracks ${{ matrix.tracks }} --output artifacts/research/tracks.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r3-shard-${{ matrix.shard }}
+          path: artifacts/research/tracks.json
+  summarize:
+    needs: evaluate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install uv==0.13.13
+      - run: uv sync --locked --python 3.12
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r3-shard-*
+          path: artifacts/shards
+      - run: uv run python -m benchmarks.heldout_r3 --collect artifacts/shards --output artifacts/research/heldout-r3.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: heldout-r3
+          path: artifacts/research/heldout-r3.json
