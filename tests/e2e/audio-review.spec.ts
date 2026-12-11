@@ -135,3 +135,33 @@ test('manual anchors can be revisited and invalid points cannot change the proje
   await page.getByRole('button',{name:'Отменить',exact:true}).click();
   await expect(page.locator('.anchorList>div')).toHaveCount(1);
 });
+
+
+test('waveform zoom and precise navigation do not persist changes to the analysis range',async({page})=>{
+  await page.goto('/');await page.locator('input[type=file]').first().setInputFiles(resolve(folder,'ui-draft.gp'));
+  await expect(page.getByRole('spinbutton',{name:'Лад',exact:true})).toHaveValue('2');
+  await page.locator('input[type=file]').nth(1).setInputFiles(resolve(folder,'ui-audio.wav'));
+  await expect(page.locator('.mediaStrip')).toContainText('ui-audio.wav',{timeout:120000});
+  const pid=await page.evaluate(()=>localStorage.getItem('lastProject'));
+  const before=await (await page.request.get(`/api/v1/projects/${pid}`)).json();
+  const wave=page.getByRole('slider',{name:/Звуковая волна/});
+  await wave.focus();await wave.press('Home');await expect(wave).toHaveAttribute('aria-valuenow','0');
+  await page.getByRole('button',{name:'+100 мс',exact:true}).click();
+  await expect(wave).toHaveAttribute('aria-valuenow','0.1');
+  await wave.press('ArrowRight');await expect(wave).toHaveAttribute('aria-valuenow','0.11');
+  await wave.press('Shift+ArrowRight');await expect(wave).toHaveAttribute('aria-valuenow','0.21');
+  await page.getByLabel('Масштаб волны',{exact:true}).selectOption('8');
+  await expect(page.getByRole('button',{name:'Сдвинуть вид вправо',exact:true})).toBeEnabled();
+  const window=page.getByLabel('Видимый интервал',{exact:true});
+  const initial=await window.innerText();
+  await page.getByRole('button',{name:'Сдвинуть вид вправо',exact:true}).click();
+  await expect(window).not.toHaveText(initial);
+  await page.getByRole('button',{name:'К курсору',exact:true}).click();await expect(window).toHaveText(initial);
+  await wave.press('End');await expect(wave).toHaveAttribute('aria-valuenow','3');
+  await expect(page.getByRole('button',{name:'+10 мс',exact:true})).toBeDisabled();
+  await wave.press('Home');await expect(wave).toHaveAttribute('aria-valuenow','0');
+  await expect(page.getByRole('button',{name:'−10 мс',exact:true})).toBeDisabled();
+  const after=await (await page.request.get(`/api/v1/projects/${pid}`)).json();
+  expect(after.revision).toBe(before.revision);expect(after.range).toEqual(before.range);
+  expect(after.anchors).toEqual(before.anchors);expect(after.score.score_json).toBe(before.score.score_json);
+});

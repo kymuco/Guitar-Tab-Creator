@@ -27,3 +27,16 @@ one sync command and one undo entry; duplicate/nonmonotone validation excludes
 the edited anchor. Cancel performs no write. Edit mode is scoped to project
 and revision and resets when selecting another note. New assertions cover
 invalid time, cancel, edit persistence, unchanged GP payload and undo.
+
+## Precision navigation follow-up
+Previous revision ffd1247 passed all 11 workflows (CI 48838444936: 190 Python
+checks per platform, 11 browser checks, Windows installer smoke). Add local
+waveform viewport zoom 1–32x, bounded pan, explicit recenter, 10/100 ms
+cursor nudges via buttons and keyboard, Home/End, pointer-cancel handling.
+Waveform uses existing cached peaks and project clock (offset/scale/audio
+start); no new peak resolution, DSP or timing evidence. Zoom is view-only,
+not the stored analysis range; seek/pan/zoom do not issue commands. Drag
+still sets a range only above the existing 120 ms threshold and 6px gesture
+threshold. Regression test checks nonmutation and precision controls.
+Manual visual/physical timing validation not done; CI only. No promotion of
+research algorithms and no dependency changes.
