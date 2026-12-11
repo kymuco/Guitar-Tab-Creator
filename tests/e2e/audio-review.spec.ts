@@ -44,7 +44,9 @@ test('audio proposals require explicit review, survive reopening and respect loc
   await overview.getByRole('button',{name:/Проверены/}).click();
   await expect(filter).toHaveValue('decided');
   await expect(page.getByText('В этой категории нет предложений.',{exact:true})).toBeVisible();
-  await filter.selectOption('actionable');
+  // The actionable category includes non-pitch proposals. Select the exact
+  // category for this real-analysis pitch fixture before focusing one card.
+  await filter.selectOption('pitch');
   const nav=page.getByLabel('Навигация по предложениям',{exact:true});
   await nav.getByRole('checkbox',{name:'Проверять по одному',exact:true}).check();
   await expect(proposal).toHaveCount(1);

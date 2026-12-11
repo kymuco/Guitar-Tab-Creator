@@ -85,3 +85,12 @@ Added a real-analysis smoke assertion and a separate read-only mocked
 multi-proposal browser scenario for deterministic navigation, filtering,
 empty boundaries and project nonmutation. Mock is UI evidence only, not
 accuracy evidence. No backend or dependency changes. Hosted CI only.
+
+## Review navigator CI follow-up
+CI 48844429862: 190 Python tests passed on both platforms; 13/14 browser
+checks passed, including the deterministic multi-proposal fixture. The
+real-analysis pitch test incorrectly assumed its pitch proposal was first
+in the mixed actionable category. Select the pitch filter before focusing;
+retain all acceptance, undo, lock and context-seek assertions. No application
+code change in this fix. Windows packaging job was cancelled after Linux
+failure. Final CI must be observed on the new revision before handoff.
