@@ -24,13 +24,17 @@ from tab_refiner.research_draft_free import candidates
 MODES = ("baseline", "short")
 
 
-def evaluate(root):
+def development_tracks(ids):
+    return choose_tracks(ids) + choose_tracks(ids, offset=2)
+
+
+def evaluate(root, *, select_tracks=development_tracks):
     rows = []
     config = AudioConfig(profile="mono-clean", alignment="order")
     with ZipFile(root / "annotation.zip") as annotations, ZipFile(root / "audio_mono-mic.zip") as audio:
         ann_members = members(annotations, ".jams")
         aud_members = members(audio, "_mic.wav")
-        roster = choose_tracks(list(ann_members)) + choose_tracks(list(ann_members), offset=2)
+        roster = select_tracks(list(ann_members))
         for identifier in roster:
             raw = checked_read(audio, aud_members[identifier])
             samples = pcm(raw)
