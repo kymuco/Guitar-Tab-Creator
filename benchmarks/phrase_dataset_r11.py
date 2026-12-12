@@ -147,16 +147,18 @@ ARCHIVES = {
 MAX_MEMBER = 20_000_000
 
 
-def choose_tracks(ids):
+def choose_tracks(ids, *, offset=0):
     """Select by filename only; fail if the fixed roster is incomplete."""
+    if type(offset) is not int or offset not in (0, 2):
+        raise ValueError("unsupported roster offset")
     if len(ids) != len(set(ids)):
         raise ValueError("duplicate track ID")
     selected = []
     for player in PLAYERS:
         candidates = sorted(i for i in ids if i.startswith(player + "_") and i.endswith("_solo"))
-        if len(candidates) < 2:
+        if len(candidates) < offset + 2:
             raise ValueError(f"missing solo tracks for {player}")
-        selected.extend(candidates[:2])
+        selected.extend(candidates[offset:offset + 2])
     return selected
 
 
@@ -193,12 +195,12 @@ def verified_archives(root):
     return provenance
 
 
-def load_clips(root):
+def load_clips(root, *, offset=0):
     clips, roster = [], []
     with ZipFile(root / "annotation.zip") as annotations, ZipFile(root / "audio_mono-mic.zip") as audio:
         annotation_members = members(annotations, ".jams")
         audio_members = members(audio, "_mic.wav")
-        for identifier in choose_tracks(list(annotation_members)):
+        for identifier in choose_tracks(list(annotation_members), offset=offset):
             labels = checked_read(annotations, annotation_members[identifier])
             raw = checked_read(audio, audio_members[identifier])
             truth = read_notes(json.loads(labels))
