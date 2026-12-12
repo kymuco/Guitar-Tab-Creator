@@ -31,3 +31,5 @@ thread; no progress/cancellation contract for this first preview.
 No public installer distribution. Independent GP7 and musician
 acceptance remain open. Serena/Context7/Playwright MCP unavailable;
 use hosted CI and exact source inspection instead.
+
+Implementation candidate uses the existing GP worker protocol and packaged adapter directory. D1 boundary correction is opt-in for short-window segmentation; ordinary review defaults unchanged. No independent visual review or security audit. Test-only revision 8e30947060f2607c96d0a40f8352c35e291921e8.

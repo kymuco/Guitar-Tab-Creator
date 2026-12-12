@@ -22,6 +22,7 @@ from pydantic import Field
 from starlette.concurrency import run_in_threadpool
 
 from .analysis import AnalysisJobs, export_analysis_reports, load_analysis, review_proposal
+from .audio_draft import MAX_AUDIO_BYTES, audio_draft
 from .backup import export_backup, restore_backup
 from .domain import NotePatch, StrictModel, events_with_time, validate_anchors
 from .fusion import AnalysisConfig, save_hand_range
@@ -385,6 +386,27 @@ def create_app(data_root: Path | None = None, origin: str | None = None) -> Fast
             },
             503,
         )
+
+    draft_lock = threading.Lock()
+
+    def preview_audio_draft(data, bpm, tuning):
+        if not draft_lock.acquire(blocking=False):
+            raise Conflict("Дождитесь завершения текущего создания черновика")
+        try:
+            return audio_draft(data, bpm, tuning)
+        finally:
+            draft_lock.release()
+
+    @app.post("/api/v1/audio-draft")
+    async def create_audio_draft(request: Request, bpm: int, tuning: str):
+        if request.headers.get("content-type", "").split(";")[0].strip() != "audio/wav":
+            raise ValueError("Отправьте WAV-запись")
+        data = bytearray()
+        async for chunk in request.stream():
+            if len(data) + len(chunk) > MAX_AUDIO_BYTES:
+                return JSONResponse({"detail": "WAV больше 11 МиБ"}, 413)
+            data.extend(chunk)
+        return await run_in_threadpool(preview_audio_draft, bytes(data), bpm, tuning)
 
     @app.get("/api/v1/projects")
     def list_projects():
