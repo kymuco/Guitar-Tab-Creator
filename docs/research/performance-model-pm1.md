@@ -50,3 +50,14 @@ details and accessible navigation. No change to existing UI in PM1.
 - Integration with actual existing GP/audio run and load_analysis.
 - Existing hosted CI, no local workstation; no manual visual acceptance.
 Serena unavailable; direct source inspection used. No independent audit.
+
+## Implementation and review
+The only new module is src/tab_refiner/performance_model.py; no existing
+production callers. The tests import the projection directly. Source
+inspection traced public_project -> events_with_time and load_analysis ->
+review_proposal, including canonical continued-review fingerprint behavior.
+PM1 does not reimplement it. No edit commands or file/network operations.
+The stricter revision requirement is a deliberate limitation, not a new
+rule for existing review. Future UI must resolve references from the same
+analysis snapshot and cannot use this output as acceptance authority.
+Test-only baseline 3b7c48c7d9928ec2126fed0571c417e0c9a4f35c; hosted RED/GREEN outcomes pending.
