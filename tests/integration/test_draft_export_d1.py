@@ -8,8 +8,8 @@ import pytest
 
 from tab_refiner.audio import AudioConfig, extract_features, segment_frames
 from tab_refiner.gp import import_gp
-from tab_refiner.research_draft_free import candidates
 from tab_refiner.research_draft_export import make_grid, render_gp
+from tab_refiner.research_draft_free import candidates
 
 TUNING = [64, 59, 55, 50, 45, 40]
 
