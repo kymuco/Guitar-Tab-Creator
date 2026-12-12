@@ -45,3 +45,5 @@ selects evidence, not path cost. No interface changes in R11.
 Test-first: exhaustive tiny DAG paths, tie/merge/skip/empty observations,
 parity with production, bounds/cancel, invalid mapping. Hosted CI with
 public checksummed archives. No workstation access or private media.
+
+Initial test-only CI 48969687651 stopped at Ruff I001/C408, corrected in 16015efbcabab714d59307768448e7b79d995837. Implementation is isolated from I1; I1 CI 48968527744 passed both OSes, 149 Python each and 24 UI. R11 tests use exhaustive paths; the benchmark uses production compare_draft, exact mapping cost parity and no writes to score. No claim of validated musical benefit before results. Manual review only, no independent security audit.
