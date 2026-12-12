@@ -34,3 +34,7 @@
 /* The waveform row sizes to its content; the document scrolls when the
    workspace exceeds the viewport. Keep controls wrappable at narrow widths. */
 .wavePanel,.waveWorkspace,.rangeEditor{min-width:0}.wavePanel .transport{flex-wrap:wrap}.wavePanel .transport>.inline{flex-wrap:wrap;min-width:0}.rangeEditor{grid-template-columns:minmax(0,1fr)}
+
+/* G1 guided review: expose the task before technical details. */
+.scorePanel .panelTitle{height:auto;min-height:49px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}.scoreActions{display:flex;gap:8px;flex-wrap:wrap;min-width:0}.scoreActions button{min-height:36px;white-space:normal}.guidedFlow{display:grid;gap:10px;border:1px solid var(--line);border-radius:6px;padding:12px;margin-top:12px}.guidedHeading{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}.guidedHeading button,.guidedDisclosure{min-height:44px}.guidedConfig{display:block;overflow-wrap:anywhere;margin:8px 0 12px}.guidedFlow p{margin:0;line-height:1.5}
+@media(max-width:800px){.scoreActions button{min-height:44px}}
