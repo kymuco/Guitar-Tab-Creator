@@ -14,7 +14,7 @@ from scipy import fft, signal
 from .domain import StrictModel
 from .media import Cancelled, binaries, run_process
 
-ALGORITHM = "audio-baseline-2.4"
+ALGORITHM = "audio-baseline-2.4-d1"
 RATE = 22050
 HOP = 220  # actual 9.977 ms, never rounded to a nominal 10 ms in timestamps
 WINDOW = 4096
@@ -185,7 +185,7 @@ def segment_frames(frames, flux, start_us, step_us):
         values = [frames[i]["midi"] for i in active]
         midi = float(np.median(values))
         first, last = active[0], active[-1]
-        near = [int(p) for p in peaks if abs(p - first) * step_us < 100000]
+        near = [int(p) for p in peaks if p <= last and abs(p - first) * step_us < 100000]
         onset = min(near, key=lambda p: abs(p - first)) if near else first
         candidates = {}
         for i in active:

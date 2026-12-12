@@ -30,3 +30,13 @@ field fails, retain diagnostics rather than dropping data or tuning the gate.
 Tests: short-segment onset, grid gaps and repeated attacks, cross-bar ties,
 collision/unplayable refusal, real synthetic PCM -> GP -> reimport with
 no original draft. Full existing hosted CI. Manual differential review only.
+
+## CLI candidate
+After normal repository setup, run from the research branch:
+`uv run python -m tab_refiner.research_draft_export recording.wav new-draft.gp --bpm 120`
+Supply actual tempo, optional --origin-us, --tuning, --capo and --frets.
+Mono PCM16 44.1 kHz, 0.1–120 seconds. Existing file refused by exclusive
+hard-link publication. Read-only source, no external requests. Import result
+into the existing editor after checking JSON residuals and provisional notes.
+D0 re-evaluation runs on D1 with new algorithm identifier; generic original
+validation failure is not yet diagnosed. No quality result assumed.

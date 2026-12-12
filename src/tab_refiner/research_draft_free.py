@@ -37,7 +37,9 @@ def candidates(observations, tuning, fret_count, capo):
             or not isinstance(alternatives, list) or len(alternatives) > 3
             or any(not _integer(a, 0, 127) for a in alternatives)
         ):
-            raise ValueError("invalid observation evidence")
+            raise ValueError(f"invalid observation evidence: {identifier}, onset={onset}, offset={offset}, "
+                             f"midi={midi}, periodicity={periodicity}, spread={spread}, frames={frames}, "
+                             f"alternatives={alternatives}")
         rounded = round(midi)
         fingerings = [
             {"string": string, "fret": rounded - open_midi - capo}
