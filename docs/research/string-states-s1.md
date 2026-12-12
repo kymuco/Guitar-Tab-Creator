@@ -38,3 +38,6 @@ review, no independent security audit. No inference accuracy experiment
 in S1; it establishes exactness of the physical model only.
 
 Test-only baseline d9f32594f58138358a773642845e492c3480d2fd. Implementation uses signature joins both directions, retains per-event options, does not emit a selected fingering. No application or DSP files modified. The report distinguishes pitch and interval model feasibility, not actual execution. CI status not assumed.
+
+## Fixture correction
+CI 48991209563: 195 passed, 1 failed. The intended impossible case used MIDI 60, which is playable on string 3 fret 5 and hence actually feasible. Replace with MIDI 62 (only string 2 at this fret bound). The solver and independent exhaustive oracle are unchanged. Corrected fixture: A must be on string 2 during B, but must be on string 1 during C, while A sustains. This is a test error, not an observed solver defect. New CI required.

@@ -32,7 +32,7 @@ def test_future_note_constrains_sustained_note():
 
 
 def test_locally_feasible_slices_can_be_globally_impossible():
-    notes = [note("a", 64, 0, 30), note("b", 65, 0, 10), note("c", 60, 20, 30)]
+    notes = [note("a", 64, 0, 30), note("b", 65, 0, 10), note("c", 62, 20, 30)]
     result = solve_string_states(notes, TUNING, 5, 0)
     assert result["status"] == "infeasible"
     assert result["reason"] == "continuity"
