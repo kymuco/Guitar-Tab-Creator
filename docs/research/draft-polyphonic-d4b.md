@@ -15,7 +15,7 @@ and physical fret bound. No hand-span cost; no asserted string identity.
 Only return positive-scoring top five hypotheses; deterministic ties:
 fewer pitches, lexicographic pitches. Return selected_pitches null;
 ranking is not probability or a confirmed note. Empty evidence abstains.
-Input <=64 peaks, finite positive frequencies <= 12000 Hz, nonnegative
+Input <=64 peaks, finite frequencies from 1 to 12000 Hz, nonnegative
 finite amplitudes <=1e12, bounded instrument; top 12 by measured
 fundamental strength then MIDI. Normalize using total measured peak
 amplitude. Duplicate frequencies are allowed as separate input peaks;
@@ -27,3 +27,5 @@ any promotion. Synthetic tests demonstrate only model contract.
 No new dependencies, no external I/O, no production changes.
 UI direction: expose competing musical hypotheses only where review helps,
 not raw spectral scoring. Manual differential review; no independent audit.
+
+Test-only baseline e341e2da424c09d58236a3f9ba00b76277cefb5f. The module compares all bounded candidate subsets, rejects local string collisions, and retains only ranked alternatives. No D4a or S1 implementation change. A temporal decoder and real-recording evaluation remain separate milestones.
