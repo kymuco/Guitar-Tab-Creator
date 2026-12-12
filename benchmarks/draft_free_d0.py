@@ -20,13 +20,13 @@ from tab_refiner.audio import AudioConfig, extract_features
 from tab_refiner.research_draft_free import candidates
 
 
-def match(predictions, truth):
+def match(predictions, truth, *, tolerance_us=50000, pitch_sensitive=True):
     """Maximum cardinality matching for equal rounded pitch and fixed onset tolerance."""
     pred, ref = defaultdict(list), defaultdict(list)
     for note in predictions:
-        pred[note["midi"]].append(note["onset_us"])
+        pred[note["midi"] if pitch_sensitive else 0].append(note["onset_us"])
     for index, note in enumerate(truth):
-        ref[round(note["midi"])].append((note["onset_us"], index))
+        ref[round(note["midi"]) if pitch_sensitive else 0].append((note["onset_us"], index))
     found = set()
     for pitch, times in pred.items():
         expected = sorted(ref[pitch])
@@ -34,9 +34,9 @@ def match(predictions, truth):
         times.sort()
         while i < len(times) and j < len(expected):
             difference = times[i] - expected[j][0]
-            if difference < -50000:
+            if difference < -tolerance_us:
                 i += 1
-            elif difference > 50000:
+            elif difference > tolerance_us:
                 j += 1
             else:
                 found.add(expected[j][1])
@@ -101,6 +101,10 @@ def evaluate(root):
                 "unplayable": len(items) - len(playable),
                 "all_playable": counts(playable, truth, isolated),
                 "strong_only": counts(strong, truth, isolated),
+                "diagnostics": {
+                    "pitch_onset_100ms": len(match(playable, truth, tolerance_us=100000)),
+                    "onset_only_50ms": len(match(playable, truth, pitch_sensitive=False)),
+                },
             })
             print(json.dumps(rows[-1]), flush=True)
     return rows
@@ -128,6 +132,8 @@ def main():
         "unplayable": sum(r["unplayable"] for r in rows), "totals": totals,
         "by_player": {p: {mode: summarize([r for r in rows if r["player"] == p], mode)
                           for mode in modes} for p in players},
+        "diagnostics": {key: sum(r["diagnostics"][key] for r in rows)
+                        for key in ("pitch_onset_100ms", "onset_only_50ms")},
         "rows": rows, "gate": {"passed": all(checks.values()), "checks": checks},
         "production_promoted": False,
     }

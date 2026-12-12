@@ -16,6 +16,7 @@ import numpy as np
 from .audio import AudioConfig, extract_features
 from .gp import NODE, ROOT, import_gp
 from .research_draft_free import candidates
+from .research_draft_rhythm import suggest_grids
 
 MAX_TICKS = 1920
 
@@ -136,20 +137,28 @@ def publish_new(path, data):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("wav", type=Path)
-    parser.add_argument("output", type=Path)
-    parser.add_argument("--bpm", type=int, required=True)
+    parser.add_argument("output", type=Path, nargs="?")
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--bpm", type=int)
+    mode.add_argument("--suggest-grid", action="store_true")
     parser.add_argument("--origin-us", type=int, default=0)
     parser.add_argument("--tuning", default="64,59,55,50,45,40")
     parser.add_argument("--frets", type=int, default=24)
     parser.add_argument("--capo", type=int, default=0)
     args = parser.parse_args()
     try:
-        if args.output.suffix.lower() != ".gp":
+        if args.suggest_grid and args.output is not None:
+            raise ValueError("grid suggestion does not accept an output path")
+        if not args.suggest_grid and (args.output is None or args.output.suffix.lower() != ".gp"):
             raise ValueError("output must be a new .gp file")
         tuning = [int(p) for p in args.tuning.split(",")]
         samples = read_wav(args.wav)
         features = extract_features(samples, AudioConfig(profile="mono-clean"), cancel=Event())
         items = candidates(features["observations"], tuning, args.frets, args.capo)
+        if args.suggest_grid:
+            report = suggest_grids(sorted(n["onset_us"] for n in items if n["midi"] is not None))
+            print(json.dumps(report, indent=2, allow_nan=False))
+            return 0
         report = make_grid(items, tuning, args.frets, args.capo, args.bpm, args.origin_us)
         if not report["exportable"]:
             print(json.dumps(report, indent=2, allow_nan=False))

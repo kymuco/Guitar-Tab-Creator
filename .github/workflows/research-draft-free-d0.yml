@@ -1,7 +1,7 @@
 name: Draft-free candidates D0
 on:
   push:
-    branches: [research/draft-free-d0, test/draft-free-d0, research/draft-export-d1]
+    branches: [research/draft-free-d0, test/draft-free-d0, research/draft-export-d1, research/draft-rhythm-d2]
     paths:
       - 'src/tab_refiner/audio.py'
       - 'src/tab_refiner/research_draft_free.py'
@@ -32,7 +32,7 @@ jobs:
       - run: uv run python -m pytest -q tests/unit/test_draft_free_d0.py
   evaluate:
     needs: verify
-    if: github.ref == 'refs/heads/research/draft-free-d0' || github.ref == 'refs/heads/research/draft-export-d1'
+    if: github.ref == 'refs/heads/research/draft-free-d0' || github.ref == 'refs/heads/research/draft-export-d1' || github.ref == 'refs/heads/research/draft-rhythm-d2'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:

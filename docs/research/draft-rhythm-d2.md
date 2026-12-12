@@ -39,3 +39,9 @@ under a confidence percentage. Show origin and residuals in details.
 Manual security review: pure bounded arithmetic, no new external I/O or
 dependencies; existing CLI exclusive output publication retained. No
 independent audit or interactive visual testing.
+
+CLI: `uv run python -m tab_refiner.research_draft_export recording.wav --suggest-grid`.
+Use the proposed BPM and origin explicitly with the D1 export command.
+Candidates beyond the D1 tick bound are also excluded. Test-only baseline dde6ddaca23f60ba1d950a2dc71721b7acaf1745.
+No changes to D1 score exporter or production review APIs. New diagnostics
+are descriptive and keep the original matcher defaults. Full CI pending.
