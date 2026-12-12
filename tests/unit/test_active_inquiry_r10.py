@@ -4,7 +4,6 @@ import pytest
 
 from tab_refiner.research_inquiry import choose_question
 
-
 IDS = tuple(f"event-{i}" for i in range(8))
 
 
