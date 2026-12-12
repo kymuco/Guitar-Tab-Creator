@@ -37,3 +37,5 @@ matching. Separate research branch, full hosted CI and checksummed
 public archives. No UI work; future UI should keep uncertainty visible
 without exposing DSP knobs. Manual bounded review, not independent ARA
 seal or security audit. Upstream 6.11 is independent; no changes to PR #2.
+
+Test-only baseline d92a4496a235d6405af6724758a0c79af54de7db. Ported R1 verbatim; new runner invokes it without harmonic mode. D2 extraction and matcher unchanged. Exact baseline reproduction required before interpreting relative results. Full CI pending.
