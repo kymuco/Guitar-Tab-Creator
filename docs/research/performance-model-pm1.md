@@ -61,3 +61,7 @@ The stricter revision requirement is a deliberate limitation, not a new
 rule for existing review. Future UI must resolve references from the same
 analysis snapshot and cannot use this output as acceptance authority.
 Test-only baseline 3b7c48c7d9928ec2126fed0571c417e0c9a4f35c; hosted RED/GREEN outcomes pending.
+
+Initial RED CI 48967211642: all 11 new tests failed on the stub. Initial
+implementation CI 48967283543 stopped at Ruff TRY004 before pytest; corrected
+the exception type for non-list references. No test assertions weakened.

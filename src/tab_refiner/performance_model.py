@@ -49,7 +49,7 @@ def _roots(events):
 
 def _references(values, known):
     if not isinstance(values, list):
-        raise ValueError("expected a reference list")
+        raise TypeError("expected a reference list")
     refs = [_identifier(value) for value in values]
     if len(set(refs)) != len(refs) or any(ref not in known for ref in refs):
         raise ValueError("duplicate or dangling evidence reference")
