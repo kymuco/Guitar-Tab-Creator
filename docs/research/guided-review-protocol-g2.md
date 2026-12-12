@@ -63,3 +63,6 @@ policy does not yet justify added runtime/interaction. Focus on I1
 usability. Actual study has not been performed; no synthetic result
 may be presented as user acceptance. Manual methodology review only,
 not independent ARA seal or security audit.
+
+## Verification scope
+Test-only baseline 530bbb44b993cead2bcb48ff4abe87c7592fd4f1 (CI 48974148196). Existing G1 evaluator and all application code unchanged. The wrapper recreates the seeded four-cell allocation, checks the separately retained plan digest and exact roster, then calls G1. This is local planning tooling, not instrumentation or a release gate override. CI outcomes must be verified on exact implementation revision.
