@@ -36,3 +36,5 @@ slices, unison/release, capo, invalid inputs and independent exhaustive
 oracle over 80 deterministic small cases. Full hosted CI, manual bounded
 review, no independent security audit. No inference accuracy experiment
 in S1; it establishes exactness of the physical model only.
+
+Test-only baseline d9f32594f58138358a773642845e492c3480d2fd. Implementation uses signature joins both directions, retains per-event options, does not emit a selected fingering. No application or DSP files modified. The report distinguishes pitch and interval model feasibility, not actual execution. CI status not assumed.
