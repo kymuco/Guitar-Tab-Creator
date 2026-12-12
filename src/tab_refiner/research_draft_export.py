@@ -15,6 +15,8 @@ import numpy as np
 
 from .audio import AudioConfig, extract_features
 from .gp import NODE, ROOT, import_gp
+from .research_audio import ALGORITHM as SHORT_ALGORITHM
+from .research_audio import short_window_observations
 from .research_draft_free import candidates
 from .research_draft_rhythm import suggest_grids
 
@@ -141,6 +143,7 @@ def main():
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--bpm", type=int)
     mode.add_argument("--suggest-grid", action="store_true")
+    parser.add_argument("--recognizer", choices=("baseline", "short"), default="baseline")
     parser.add_argument("--origin-us", type=int, default=0)
     parser.add_argument("--tuning", default="64,59,55,50,45,40")
     parser.add_argument("--frets", type=int, default=24)
@@ -153,13 +156,20 @@ def main():
             raise ValueError("output must be a new .gp file")
         tuning = [int(p) for p in args.tuning.split(",")]
         samples = read_wav(args.wav)
-        features = extract_features(samples, AudioConfig(profile="mono-clean"), cancel=Event())
-        items = candidates(features["observations"], tuning, args.frets, args.capo)
+        config = AudioConfig(profile="mono-clean")
+        features = extract_features(samples, config, cancel=Event())
+        observations = features["observations"]
+        recognizer = features["algorithm"]
+        if args.recognizer == "short":
+            observations = short_window_observations(samples, config, features)
+            recognizer = SHORT_ALGORITHM
+        items = candidates(observations, tuning, args.frets, args.capo)
         if args.suggest_grid:
             report = suggest_grids(sorted(n["onset_us"] for n in items if n["midi"] is not None))
-            print(json.dumps(report, indent=2, allow_nan=False))
+            print(json.dumps({**report, "recognizer": recognizer}, indent=2, allow_nan=False))
             return 0
         report = make_grid(items, tuning, args.frets, args.capo, args.bpm, args.origin_us)
+        report["recognizer"] = recognizer
         if not report["exportable"]:
             print(json.dumps(report, indent=2, allow_nan=False))
             return 2
