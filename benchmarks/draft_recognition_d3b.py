@@ -5,8 +5,8 @@ import json
 from pathlib import Path
 from random import Random
 
-from benchmarks.draft_recognition_d3a import MODES, development_tracks, evaluate
 from benchmarks.draft_free_d0 import summarize
+from benchmarks.draft_recognition_d3a import MODES, development_tracks, evaluate
 from benchmarks.phrase_dataset_r11 import PLAYERS, choose_tracks, verified_archives
 
 
