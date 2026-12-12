@@ -1,6 +1,6 @@
 """Temporal joint-pitch hypotheses and real PCM, research only."""
 
-from itertools import product
+from itertools import pairwise, product
 
 import numpy as np
 import pytest
@@ -31,7 +31,7 @@ def test_decoder_matches_exhaustive_objective():
     def objective(path):
         states = [()] + [state for state, _ in path] + [()]
         return sum(score for _, score in path) - .2 * sum(
-            len(set(a) ^ set(b)) for a, b in zip(states[:-1], states[1:], strict=True)
+            len(set(a) ^ set(b)) for a, b in pairwise(states)
         )
 
     selected = decode_frames(frames)
