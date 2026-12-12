@@ -7,7 +7,6 @@ from tab_refiner.alignment import align_sequence
 from tab_refiner.audio import AudioConfig
 from tab_refiner.research_phrase import mapping_costs
 
-
 CONFIG = AudioConfig(alignment="order")
 STATE = {"anchors": [], "timing": {}}
 
@@ -22,7 +21,7 @@ def obs(midi, i):
 
 def oracle(groups, observations):
     n, m = len(groups), len(observations)
-    scores = [dict() for _ in groups]
+    scores = [{} for _ in groups]
 
     def visit(i, j, cost, mappings):
         if i == n:
