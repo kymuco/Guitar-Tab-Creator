@@ -34,7 +34,7 @@ commands, accepted, rejected}. For aborted sessions use only participant,
 mode, clip, status:aborted. Missing session = absent record.
 Only opaque IDs matching ASCII [A-Za-z0-9_-]{1,32}, no names, paths, media,
 free-form text, timestamps, raw GP or fingerprints. Operator is responsible
-for pseudonymization. Integers are nonnegative, active time strictly positive.
+for pseudonymization. Integers are nonnegative and at most 2^53-1; active time strictly positive.
 Strict fields and identity matching; no duplicate participants or sessions.
 Limit 200 planned participants, 400 sessions and 1 MiB input. No network,
 automatic telemetry, project changes, persistent user tracking or uploads.
