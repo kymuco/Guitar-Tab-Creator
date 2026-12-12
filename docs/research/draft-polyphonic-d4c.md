@@ -39,3 +39,5 @@ musician benefit not measured. Synthetic PCM test is only feasibility.
 Manual differential review: pure local bounded inference, no write
 authority, no external service. UI later: one recording-first flow,
 surface actionable ambiguity instead of confidence percentages.
+
+Test-only revision 1fd1c2b633f14a0f39655a4458bcf35a28485299. The decoder is exact only over available top-five frame alternatives. Real-track evaluation is required. No changes to the frozen frame scorer or D3a baseline.
