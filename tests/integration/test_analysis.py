@@ -402,3 +402,24 @@ def test_frequency_floor_follows_tuning_and_respects_override(
         run_analysis(
             store, state, "asset", config, 0, 1000000, str(uuid4()), threading.Event(), lambda *a: None
         )
+
+
+def test_performance_projection_uses_real_analysis_without_writes(audio_project):
+    from tab_refiner.performance_model import build_performance_model
+    from tab_refiner.project import public_project
+
+    store, state, asset = audio_project
+    result = analyze(store, state, asset)
+    loaded = load_analysis(store.directory(state["id"]), result["id"], state)
+    before = json.dumps(store.get(state["id"]), sort_keys=True)
+    model = build_performance_model(public_project(state), loaded)
+    pitch = next(p for p in loaded["proposals"] if p["kind"] == "pitch")
+    assert pitch["id"] in model["evidence"][pitch["event_id"]]["proposal_ids"]
+    assert model["evidence"][pitch["event_id"]]["alignment"] == "matched"
+    assert model["write_authority"] is False
+    assert json.dumps(store.get(state["id"]), sort_keys=True) == before
+    accepted = accept(store, state, loaded, pitch)
+    reviewed = load_analysis(store.directory(state["id"]), loaded["id"], accepted)
+    assert not reviewed["stale"]
+    with pytest.raises(ValueError):
+        build_performance_model(public_project(accepted), reviewed)

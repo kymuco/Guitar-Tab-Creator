@@ -1,0 +1,52 @@
+# Performance Model PM1 — read-only evidence projection
+
+Scope: research spike adjacent to stage 6.12, not acceptance of stage 6.
+Base 8203bdacf052f93ea967518772de062549531846. Independent from unmerged UI/research branches.
+The score remains the sole editable model. Analysis is a source of
+observations and hypotheses, not proof of a correct score. No new
+inference, write API, storage, schema migration, external AI or UI.
+
+## Contract
+Build from a public_project snapshot and its load_analysis response.
+Require project identity, exactly matching input revision and explicit
+stale=false. This intentionally excludes even some valid continued review
+sessions after revision changes. Do not bypass the canonical freshness
+gate or claim the projection independently proves freshness. Caller must
+use server-generated snapshots, not untrusted client assertions. A future
+API adapter must bind both to a consistent server snapshot.
+
+One note row per selected-track event, keeping stable event ID, GP address,
+beat/duration, written pitch/string/fret, recording-time estimate, locks
+and tie root. Follow tie_origin only within selected track; reject cycles
+and dangling refs. A tied continuation references the root evidence,
+not an independent attack. Group evidence is linked by root ID.
+
+Index existing observation IDs, matches, proposal IDs, fusion segment
+and technique measurement event IDs. Reject missing or duplicate
+references and wrong-track links. Preserve merged and shared audio
+references, explicitly mark shared observation IDs. Do not turn
+unmatched audio into missing notes or absence of evidence into correctness.
+Distinguish matched, explicitly unmatched and not_assessed. Report
+unlinked observations separately. Store only selected draft fields and
+read-only references; do not duplicate raw frames, GP blobs, private paths,
+candidate arrays or media. Existing proposals remain in their source
+analysis with original reason, status, alternatives and actionability.
+Projection never supplies authorization to apply a proposal.
+
+## Product design
+A later score-centered inspector may use the note ID to resolve audio,
+visual and technique evidence in one place, and show the source reason
+when available. Distinct labels: written, observed, inferred, not assessed.
+No percentage confidence, no green "correct" badge merely for a match.
+Show stale/unknown explicitly. Use progressive disclosure for technical
+details and accessible navigation. No change to existing UI in PM1.
+
+## Verification
+- Synthetic public-snapshot fixture: ties, shared and merged observations,
+  unmatched vs not assessed, audio-only observations, fusion/technique
+  references; input immutability and deterministic output.
+- Reject stale, unknown freshness, wrong project/revision/track, dangling
+  or duplicate references, cycles and inconsistent member links.
+- Integration with actual existing GP/audio run and load_analysis.
+- Existing hosted CI, no local workstation; no manual visual acceptance.
+Serena unavailable; direct source inspection used. No independent audit.
