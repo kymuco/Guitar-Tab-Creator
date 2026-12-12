@@ -7,6 +7,7 @@ import os
 import subprocess
 import tempfile
 import wave
+from itertools import pairwise
 from pathlib import Path
 from threading import Event
 
@@ -47,7 +48,7 @@ def make_grid(items, tuning, fret_count, capo, bpm, origin_us):
             **item, "start_tick": start, "end_tick": end, "fingering": dict(fingering),
             "fingering_confirmed": False, "duration_shortened": False,
         })
-    for first, second in zip(notes, notes[1:]):
+    for first, second in pairwise(notes):
         if first["start_tick"] == second["start_tick"]:
             for note in (first, second):
                 issues.append({"source_id": note["source_id"], "reason": "attack_collision"})
