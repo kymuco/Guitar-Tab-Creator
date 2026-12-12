@@ -499,3 +499,66 @@ test('waveform drag selects a sub-120ms range at maximum zoom and short pointer 
   await expect.poll(async()=>(await read()).range).toEqual(before.range);
   expect((await read()).range_auto).toBe(before.range_auto);
 });
+
+
+test('guided score review exposes one next action while keeping settings and explicit review available',async({page})=>{
+  await page.setViewportSize({width:1280,height:800});
+  await page.goto('/');
+  await page.locator('input[type=file]').first().setInputFiles(resolve(folder,'ui-draft.gp'));
+  await expect(page.getByRole('spinbutton',{name:'Лад',exact:true})).toHaveValue('2');
+  const pid=await page.evaluate(()=>localStorage.getItem('lastProject'));
+  const read=async()=>await (await page.request.get(`/api/v1/projects/${pid}`)).json();
+  const before=await read();
+  const guide=page.getByRole('button',{name:'Проверить исполнение',exact:true});
+  await guide.click();
+  const flow=page.getByRole('region',{name:'Пошаговая сверка'});
+  await expect(flow).toBeVisible();
+  await expect(flow.getByText('Добавьте запись со звуком.',{exact:true})).toBeVisible();
+  const analyze=page.getByRole('button',{name:'Анализировать участок',exact:true});
+  await expect(analyze).toBeDisabled();
+  await expect(page.getByLabel('Профиль аудио',{exact:true})).toBeVisible();
+  const advanced=page.getByRole('button',{name:'Дополнительные параметры',exact:true});
+  await expect(advanced).toHaveAttribute('aria-expanded','false');
+  await expect(page.getByLabel('Канал анализа',{exact:true})).toBeHidden();
+  await advanced.click();
+  await expect(page.getByLabel('Канал анализа',{exact:true})).toBeVisible();
+  await page.getByLabel('Канал анализа',{exact:true}).selectOption('left');
+  await advanced.click();
+  await expect(flow).toBeVisible();
+  await advanced.click();
+  await expect(page.getByLabel('Канал анализа',{exact:true})).toHaveValue('left');
+  await page.getByLabel('Канал анализа',{exact:true}).selectOption('auto');
+  await advanced.click();
+  expect((await read()).revision).toBe(before.revision);
+
+  const requests:string[]=[];
+  page.on('request',req=>{
+    if(req.method()==='POST'&&(req.url().endsWith('/analyze')||req.url().endsWith('/commands')))requests.push(req.url());
+  });
+  await page.locator('input[type=file]').nth(1).setInputFiles(resolve(folder,'ui-audio.wav'));
+  await expect(page.locator('.mediaStrip')).toContainText('ui-audio.wav',{timeout:120000});
+  await expect(analyze).toBeEnabled();
+  expect(requests).toEqual([]);
+  const imported=await read();
+  await analyze.click();
+  const nav=page.getByLabel('Навигация по предложениям',{exact:true});
+  await expect(nav.getByRole('checkbox',{name:'Проверять по одному',exact:true})).toBeChecked({timeout:120000});
+  await page.getByLabel('Фильтр предложений',{exact:true}).selectOption('pitch');
+  const proposal=page.locator('.proposalCard[data-kind=pitch]');
+  await expect(proposal).toContainText('F♯4 → E4');
+  await expect(proposal.getByRole('button',{name:'Принять',exact:true})).toBeDisabled();
+  await nav.getByRole('button',{name:'К предложению',exact:true}).click();
+  const diagnostics=page.getByRole('button',{name:'Подробности анализа',exact:true});
+  await expect(diagnostics).toHaveAttribute('aria-expanded','false');
+  await diagnostics.click();
+  await expect(diagnostics).toHaveAttribute('aria-expanded','true');
+  expect(requests.filter(x=>x.endsWith('/commands'))).toEqual([]);
+  const reviewed=await read();
+  expect(reviewed.score.score_json).toBe(imported.score.score_json);
+  expect(reviewed.range).toEqual(imported.range);
+  expect(reviewed.anchors).toEqual(imported.anchors);
+  await page.getByRole('button',{name:'Обычный режим',exact:true}).click();
+  await expect(flow).toHaveCount(0);
+  await expect(page.getByLabel('Канал анализа',{exact:true})).toBeVisible();
+  expect(requests.filter(x=>x.endsWith('/commands'))).toEqual([]);
+});
