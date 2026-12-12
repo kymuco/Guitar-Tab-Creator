@@ -37,3 +37,5 @@ promote based on development data. Real note identity and fingering need
 independent annotated verification before creating GP. UI would expose
 uncertain notes and allow explicit correction, not silently guess.
 Existing R11/R12 not modified. Hosted CI only.
+
+Implementation candidate: pure projection and full-track benchmark. Test-only baseline 2ad31a2b3a0961ce6f4e2148c90d16255510051b. Bounds: 4–6 strings, 1–36 physical frets, capo within fret count, <=2400 observations. If an observation violates the contract, evaluation stops rather than silently excluding it. The comparison is not an improvement in DSP; strong-only is a selection diagnostic. No test results assumed until CI completes.
