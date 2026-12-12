@@ -3,7 +3,7 @@
 import numpy as np
 import pytest
 
-from tab_refiner.research_polyphonic import secondary_pitch, secondary_notes
+from tab_refiner.research_polyphonic import secondary_notes, secondary_pitch
 
 TUNING = [64, 59, 55, 50, 45, 40]
 
