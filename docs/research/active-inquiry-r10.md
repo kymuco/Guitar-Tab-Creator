@@ -63,3 +63,9 @@ Before UI integration, design a score-centered question card with
 explicit confirm/skip, evidence provenance, stale/revision guards,
 local-only data and undo. Do not infer calibrated confidence from
 disagreement. Do not remove existing manual tools.
+
+## Execution log
+Initial test-only CI 48963060587 and implementation CI 48963136569 stopped
+at Ruff (import spacing and closure binding), before executing R10 assertions.
+Corrected without changing the locked policy or gate. Corrected test-only
+revision: 0e67ccba6df20d4a84606ebb1ad609691f05c92e. RED/GREEN not yet observed for this selector.

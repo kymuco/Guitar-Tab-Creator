@@ -70,7 +70,7 @@ def evaluate(clips):
         rng = Random(61701 + i)
         noise = [rng.randint(-40000, 40000) for _ in truth]
 
-        def answer(index):
+        def answer(index, truth=truth, crop_start=crop_start, noise=noise):
             return max(0, truth[index]["onset_us"] - crop_start + noise[index])
 
         for rate in RATES:
