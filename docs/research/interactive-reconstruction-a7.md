@@ -329,3 +329,47 @@ Full history copying may increase archive size; no performance
 measurements. Restore validation is not continuous validation of a
 hostile local database. UI presentation and user pilot remain pending.
 CI required before GREEN.
+
+## A7.3b — review decision UX, RED contract
+
+A7.2 2cff7625e5f120a460cce41772c228413a7094b8 same-SHA repeat
+49090677647 completed both matrix jobs: Windows 151006224795
+258 pytest and build/package, Ubuntu 151006224973 258 pytest and
+38 E2E. Adapter 49090677632 passed. Earlier Windows cancellation
+latency failure remains an unresolved repeatability risk; no threshold
+change. A7.3a bbf4844406ff9102aff9260b70600f85e195d67e adapter
+49091190931 passed; Workstation 49091190976 still running at branch
+creation. Do not promote until parent and candidate full GREEN.
+
+Inside existing InitialReview item, display explicit historical
+attention status: "Решение: не отмечено", "Решение: проверено" or
+"Решение: отложено". Actions "Отметить проверенным" and
+"Отложить проверку"; disable current decision and duplicate/pending
+writes. Show reviewed count (not transcription accuracy), and
+"Отметка не подтверждает правильность ноты." No new screen or modal,
+no automatic advance, no automatic note change. Use server-owned
+project metadata only with matching ledger identity and valid schema;
+never display optimistic confirmation. Use existing revision-checked
+command path, explicit exact payload and one request per gesture;
+409 refresh, preserve visible failure and require explicit retry.
+Undo/redo in existing header, no separate undo stack. Keep historical
+queue and counts unchanged after marks; all observations still visible.
+Text status and existing focus style, >=44px targets. Do not add
+buttons for ordinary projects, missing/unavailable evidence, or
+unverified metadata. Global command errors remain visible.
+
+New E2E fixture uses actual local WAV recognition and server ledger:
+standard tuning, 64/38/69 MIDI with D2 below open E2 but within
+recognizer range. This fixture is a hypothesis until CI observes
+the queued unplayable observation; setup asserts actual source ID,
+reason and availability, no mock or invented evidence. If fixture
+fails, diagnose before implementation. Existing default fixture
+unchanged. Two E2E tests: real command and exact payload, reload,
+reviewed/deferred, two undo and redo operations, no changes to
+other project state or historical queue; real concurrent rename
+causing 409, no optimistic mark or implicit retry, explicit retry
+with new revision. Backend tests cover persistence and restore.
+Expected RED: missing decision controls/status, not fixture errors.
+No UI production changes yet. Pending lost-response recovery,
+source-switch/cancel probes, visual and accessibility acceptance,
+and user pilot. No promotion.

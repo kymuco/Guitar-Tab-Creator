@@ -1,6 +1,6 @@
 import {test,expect,type Page} from '@playwright/test';
 
-async function prepare(page:Page,research=false){
+async function prepare(page:Page,research=false,pitches=[64,67,69]){
   await page.goto('/');
   const before=await (await page.request.get('/api/v1/projects')).json();
   const rate=44100,samples=rate*2,buffer=Buffer.alloc(44+2*samples);
@@ -9,7 +9,7 @@ async function prepare(page:Page,research=false){
   buffer.writeUInt32LE(rate,24);buffer.writeUInt32LE(rate*2,28);
   buffer.writeUInt16LE(2,32);buffer.writeUInt16LE(16,34);buffer.write('data',36);
   buffer.writeUInt32LE(samples*2,40);
-  [64,67,69].forEach((pitch,i)=>{
+  pitches.forEach((pitch,i)=>{
     const start=Math.round(rate*(.125+.5*i));
     for(let j=0;j<Math.round(rate*.35);j++)buffer.writeInt16LE(Math.round(16000*Math.sin(2*Math.PI*440*2**((pitch-69)/12)*j/rate)),44+2*(start+j));
   });
@@ -135,8 +135,8 @@ test('research draft remains editable after media request failure and retries th
 });
 
 
-async function openResearchForReview(page:Page){
-  const {buffer}=await prepare(page,true);
+async function openResearchForReview(page:Page,pitches=[64,67,69]){
+  const {buffer}=await prepare(page,true,pitches);
   const response=page.waitForResponse(r=>r.request().method()==='POST'&&r.url().includes('/research/audio-draft/')&&r.url().endsWith('/commit'));
   await page.getByRole('button',{name:'Открыть черновик',exact:true}).click();
   const {project_id:id}=await (await response).json();
@@ -247,4 +247,102 @@ test('initial review refuses seeking when original media is unavailable and dist
   await expect(review.getByRole('button',{name:'Перейти к наблюдению',exact:true})).toHaveCount(0);
   await expect(review.getByText('К проверке: 0',{exact:true})).toHaveCount(0);
   expect(await (await page.request.get(url)).json()).toEqual(initial);
+});
+
+
+async function openRealDecisionReview(page:Page){
+  // D2 (73.4 Hz) is inside the recognizer's 65–1400 Hz search range
+  // but below the lowest standard-tuned guitar string (E2).
+  // Keep the other two tones playable. Do not mock source identity.
+  const {id}=await openResearchForReview(page,[64,38,69]);
+  await expect(page.getByRole('region',{name:'Исходная запись черновика'})).toContainText('Запись готова к прослушиванию',{timeout:120000});
+  const url='/api/v1/projects/'+id;
+  const evidenceResponse=await page.request.get(reviewPath(id));
+  expect(evidenceResponse.ok(),await evidenceResponse.text()).toBe(true);
+  const evidence=await evidenceResponse.json();
+  expect(evidence.status).toBe('available');
+  expect(evidence.items.length,'synthetic low tone must yield a real queued observation').toBeGreaterThan(0);
+  const item=evidence.items[0];
+  expect(item.disposition).toBe('excluded');
+  expect(item.reasons).toContain('unplayable_pitch');
+  const initial=await (await page.request.get(url)).json();
+  const review=await openInitialReview(page);
+  await expect(review).toContainText('Высота вне диапазона инструмента');
+  return {id,url,evidence,item,initial,review};
+}
+
+test('initial review decisions persist and are reversible without editing the score',async({page})=>{
+  const {url,evidence,item,initial,review}=await openRealDecisionReview(page);
+  const state=async()=>await (await page.request.get(url)).json();
+  const mark=review.getByRole('button',{name:'Отметить проверенным',exact:true});
+  const defer=review.getByRole('button',{name:'Отложить проверку',exact:true});
+  await expect(review).toContainText('Решение: не отмечено');
+  await expect(review).toContainText('Отметка не подтверждает правильность ноты.');
+  await expect(mark).toBeEnabled();
+  const response=page.waitForResponse(r=>r.url().endsWith(url+'/commands')&&r.request().method()==='POST');
+  await mark.click();
+  const saved=await response;
+  expect(saved.ok(),await saved.text()).toBe(true);
+  const command=saved.request().postDataJSON();
+  expect(command).toMatchObject({kind:'initial_review_decision',expected_revision:initial.revision,payload:{
+    source_id:item.source_id,decision:'reviewed',ledger_sha256:initial.draft_evidence.ledger_sha256,
+  }});
+  expect(Object.keys(command.payload).sort()).toEqual(['decision','ledger_sha256','source_id']);
+  await expect(review).toContainText('Решение: проверено');
+  await expect(review).toContainText('Проверено: 1');
+  await expect(mark).toBeDisabled();
+  const first=await state();
+  expect(first.initial_review_decisions).toEqual({schema:'initial-review-decisions-a7.v1',ledger_sha256:initial.draft_evidence.ledger_sha256,items:{[item.source_id]:'reviewed'}});
+  expect(first.revision).toBe(initial.revision+1);
+  await page.reload();
+  await expect(page.getByRole('region',{name:'Исходная запись черновика'})).toContainText('Запись готова к прослушиванию',{timeout:120000});
+  const reopened=await openInitialReview(page);
+  await expect(reopened).toContainText('Решение: проверено');
+  expect(await state()).toEqual(first);
+  await defer.click();
+  await expect(review).toContainText('Решение: отложено');
+  expect((await state()).initial_review_decisions.items).toEqual({[item.source_id]:'deferred'});
+  const undo=page.getByRole('button',{name:'Отменить',exact:true});
+  const redo=page.getByRole('button',{name:'Повторить',exact:true});
+  await undo.click();
+  await expect(review).toContainText('Решение: проверено');
+  await undo.click();
+  await expect(review).toContainText('Решение: не отмечено');
+  expect((await state()).initial_review_decisions).toBeUndefined();
+  await redo.click();
+  await expect(review).toContainText('Решение: проверено');
+  await redo.click();
+  await expect(review).toContainText('Решение: отложено');
+  const final=await state();
+  const {revision:_,can_undo:__,can_redo:___,initial_review_decisions:____,...actual}=final;
+  const {revision:_a,can_undo:_b,can_redo:_c,...expected}=initial;
+  expect(actual).toEqual(expected);
+  expect(await (await page.request.get(reviewPath(initial.id))).json()).toEqual(evidence);
+});
+
+test('initial review decision rejects stale revision and does not optimistically mark',async({page})=>{
+  const {url,item,initial,review}=await openRealDecisionReview(page);
+  const mark=review.getByRole('button',{name:'Отметить проверенным',exact:true});
+  await expect(mark).toBeEnabled();
+  const external=await page.request.post(url+'/commands',{
+    headers:{Origin:new URL(page.url()).origin},
+    data:{kind:'name',expected_revision:initial.revision,idempotency_key:'a7-review-external-'+initial.id,payload:{name:'Проверка конфликта ревизий'}},
+  });
+  expect(external.ok(),await external.text()).toBe(true);
+  const changed=await external.json();
+  const failed=page.waitForResponse(r=>r.url().endsWith(url+'/commands')&&r.request().method()==='POST');
+  await mark.click();
+  expect((await failed).status()).toBe(409);
+  await expect(review).toContainText('Решение: не отмечено');
+  await expect(page.getByText('Проект изменился в другом окне. Обновите его перед повторной правкой',{exact:false})).toBeVisible();
+  expect(await (await page.request.get(url)).json()).toEqual(changed);
+  // Explicit retry only after the refreshed revision; never retry silently.
+  await expect(mark).toBeEnabled();
+  await mark.click();
+  await expect(review).toContainText('Решение: проверено');
+  const final=await (await page.request.get(url)).json();
+  expect(final.revision).toBe(changed.revision+1);
+  expect(final.initial_review_decisions.items).toEqual({[item.source_id]:'reviewed'});
+  expect(final.score).toEqual(initial.score);
+  expect(final.draft_evidence).toEqual(initial.draft_evidence);
 });
