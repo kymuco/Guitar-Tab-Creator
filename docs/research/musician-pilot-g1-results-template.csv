@@ -1,0 +1,1 @@
+participant_code,task_code,condition,order_index,experience_band,active_seconds,elapsed_seconds,machine_wait_seconds,break_seconds,status,completion_reason,export_ok,pitch_onset_f1,duration_error_ms,impossible_fingering_count,severe_error_count,assessor_agreement,usable,help_requests,usability_1_to_5,protocol_deviation
