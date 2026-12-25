@@ -1,0 +1,79 @@
+[
+  {
+    "key": "acoustic_G2",
+    "original": "_newAGuitarGUp2.MP4",
+    "lane": 3,
+    "bytes": 116863601,
+    "sha256": "2d847603bdc7bc546a2167aebed8439551141b073b301a2940a052493b0fe7df"
+  },
+  {
+    "key": "acoustic_D2",
+    "original": "_newAGuitarDUp2.MP4",
+    "lane": 2,
+    "bytes": 110940890,
+    "sha256": "8dd0827177aa178c2ff20f2038cbe560340c7787c4e16c73222e6b8fc73bbef2"
+  },
+  {
+    "key": "electric_A",
+    "original": "_newEGuitarA1.MP4",
+    "lane": 1,
+    "bytes": 113828474,
+    "sha256": "f33eaca789737e28e17a6f18ff9b91800c52e672ba1bc75dc54fd13a2fecd8bf"
+  },
+  {
+    "key": "electric_G2",
+    "original": "_newEGuitarG2.MP4",
+    "lane": 3,
+    "bytes": 114216765,
+    "sha256": "1a9d8d3429d95cc441079bf3c355c5152967fab360bfc933a59980db458b456c"
+  },
+  {
+    "key": "acoustic_A",
+    "original": "newAGuitarAUp.MP4",
+    "lane": 1,
+    "bytes": 99131258,
+    "sha256": "e3b42e381ee5b3f491df2dcd06c5f9303d521773e1c48acc28998d00293a6e23"
+  },
+  {
+    "key": "electric_G",
+    "original": "_newEGuitarG1.MP4",
+    "lane": 3,
+    "bytes": 120605384,
+    "sha256": "6bbe320147c062a27ef4de12cc5b3d8a569bc2f3969bc8b69652951c31274111"
+  },
+  {
+    "key": "acoustic_E",
+    "original": "newAGuitarEUp.MP4",
+    "lane": 0,
+    "bytes": 98980257,
+    "sha256": "686ee1872cb21a281b995f05da192e1fa57750e3bae89c429b0da09d0073e0c8"
+  },
+  {
+    "key": "acoustic_D",
+    "original": "_newAGuitarDUp.MP4",
+    "lane": 2,
+    "bytes": 116100748,
+    "sha256": "853563312ef98ff227e08f1a1ccb77bef9a8ec6955df8bc7e904043579dedab1"
+  },
+  {
+    "key": "acoustic_G",
+    "original": "_newAGuitarGUp.MP4",
+    "lane": 3,
+    "bytes": 122744102,
+    "sha256": "db049513c85059c9df902b96f4b2434f7997fade47101f703993da464e308913"
+  },
+  {
+    "key": "electric_E",
+    "original": "_newEGuitarE1.MP4",
+    "lane": 0,
+    "bytes": 111611929,
+    "sha256": "0284fa5bd643f9ceb0118979e5704e9351cb79fb69e1602788d7d415b17a6e69"
+  },
+  {
+    "key": "acoustic_A2",
+    "original": "newAGuitarAUp2.MP4",
+    "lane": 1,
+    "bytes": 97248908,
+    "sha256": "cc770945875f33d4517d93c20a3069fa9bddaf05f84f5c92e79ccb4f257584e7"
+  }
+]

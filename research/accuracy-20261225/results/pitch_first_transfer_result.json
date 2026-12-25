@@ -1,0 +1,1846 @@
+{
+  "protocol": "12 newly selected disjoint drill clips from same two performers/guitars, fixed earlier weights and .4/.1 threshold/separation; no recalibration beyond same scales_A profiles. Compare frozen baseline and new pitch-first strict assignment, no test fit; 44.8s cutoff, 50/100ms.",
+  "selection": {
+    "model": "extended",
+    "arm": [
+      "replace",
+      0.4,
+      0.1
+    ],
+    "trim": false
+  },
+  "per_clip": {
+    "P1_chords_Set1_m7b5": {
+      "baseline": {
+        "pitch50": {
+          "tp": 41,
+          "pred": 42,
+          "ref": 43,
+          "precision": 0.9761904761904762,
+          "recall": 0.9534883720930233,
+          "f1": 0.9647058823529412
+        },
+        "exact50": {
+          "tp": 38,
+          "pred": 42,
+          "ref": 43,
+          "precision": 0.9047619047619048,
+          "recall": 0.8837209302325582,
+          "f1": 0.8941176470588236
+        },
+        "pitch100": {
+          "tp": 41,
+          "pred": 42,
+          "ref": 43,
+          "precision": 0.9761904761904762,
+          "recall": 0.9534883720930233,
+          "f1": 0.9647058823529412
+        },
+        "exact100": {
+          "tp": 38,
+          "pred": 42,
+          "ref": 43,
+          "precision": 0.9047619047619048,
+          "recall": 0.8837209302325582,
+          "f1": 0.8941176470588236
+        },
+        "chords": [
+          16,
+          14,
+          13
+        ]
+      },
+      "new": {
+        "pitch50": {
+          "tp": 41,
+          "pred": 42,
+          "ref": 43,
+          "precision": 0.9761904761904762,
+          "recall": 0.9534883720930233,
+          "f1": 0.9647058823529412
+        },
+        "exact50": {
+          "tp": 36,
+          "pred": 42,
+          "ref": 43,
+          "precision": 0.8571428571428571,
+          "recall": 0.8372093023255814,
+          "f1": 0.8470588235294118
+        },
+        "pitch100": {
+          "tp": 41,
+          "pred": 42,
+          "ref": 43,
+          "precision": 0.9761904761904762,
+          "recall": 0.9534883720930233,
+          "f1": 0.9647058823529412
+        },
+        "exact100": {
+          "tp": 36,
+          "pred": 42,
+          "ref": 43,
+          "precision": 0.8571428571428571,
+          "recall": 0.8372093023255814,
+          "f1": 0.8470588235294118
+        },
+        "chords": [
+          16,
+          14,
+          11
+        ]
+      },
+      "pitch_ledger": {
+        "tp": 41,
+        "pred": 42,
+        "ref": 43,
+        "precision": 0.9761904761904762,
+        "recall": 0.9534883720930233,
+        "f1": 0.9647058823529412
+      },
+      "assignment": {
+        "optimal": true,
+        "resolved": 42,
+        "held": 0,
+        "trimmed": 0,
+        "variables": 177,
+        "conflicts": 0
+      },
+      "changes": {
+        "old_pitch_matches": 41,
+        "new_pitch_matches": 41,
+        "pitch_recovered": 2,
+        "pitch_lost": 2,
+        "old_exact_matches": 38,
+        "new_exact_matches": 36,
+        "exact_recovered": 1,
+        "exact_lost": 3,
+        "old_missing_filtered50": 2,
+        "recovered_filtered50": 2
+      }
+    },
+    "P1_chords_Set2_7": {
+      "baseline": {
+        "pitch50": {
+          "tp": 45,
+          "pred": 50,
+          "ref": 48,
+          "precision": 0.9,
+          "recall": 0.9375,
+          "f1": 0.9183673469387755
+        },
+        "exact50": {
+          "tp": 35,
+          "pred": 50,
+          "ref": 48,
+          "precision": 0.7,
+          "recall": 0.7291666666666666,
+          "f1": 0.7142857142857143
+        },
+        "pitch100": {
+          "tp": 46,
+          "pred": 50,
+          "ref": 48,
+          "precision": 0.92,
+          "recall": 0.9583333333333334,
+          "f1": 0.9387755102040817
+        },
+        "exact100": {
+          "tp": 35,
+          "pred": 50,
+          "ref": 48,
+          "precision": 0.7,
+          "recall": 0.7291666666666666,
+          "f1": 0.7142857142857143
+        },
+        "chords": [
+          17,
+          14,
+          9
+        ]
+      },
+      "new": {
+        "pitch50": {
+          "tp": 45,
+          "pred": 46,
+          "ref": 48,
+          "precision": 0.9782608695652174,
+          "recall": 0.9375,
+          "f1": 0.9574468085106383
+        },
+        "exact50": {
+          "tp": 36,
+          "pred": 46,
+          "ref": 48,
+          "precision": 0.782608695652174,
+          "recall": 0.75,
+          "f1": 0.7659574468085106
+        },
+        "pitch100": {
+          "tp": 45,
+          "pred": 46,
+          "ref": 48,
+          "precision": 0.9782608695652174,
+          "recall": 0.9375,
+          "f1": 0.9574468085106383
+        },
+        "exact100": {
+          "tp": 36,
+          "pred": 46,
+          "ref": 48,
+          "precision": 0.782608695652174,
+          "recall": 0.75,
+          "f1": 0.7659574468085106
+        },
+        "chords": [
+          17,
+          14,
+          11
+        ]
+      },
+      "pitch_ledger": {
+        "tp": 45,
+        "pred": 46,
+        "ref": 48,
+        "precision": 0.9782608695652174,
+        "recall": 0.9375,
+        "f1": 0.9574468085106383
+      },
+      "assignment": {
+        "optimal": true,
+        "resolved": 46,
+        "held": 0,
+        "trimmed": 0,
+        "variables": 186,
+        "conflicts": 0
+      },
+      "changes": {
+        "old_pitch_matches": 45,
+        "new_pitch_matches": 45,
+        "pitch_recovered": 1,
+        "pitch_lost": 1,
+        "old_exact_matches": 35,
+        "new_exact_matches": 36,
+        "exact_recovered": 4,
+        "exact_lost": 3,
+        "old_missing_timing": 1,
+        "recovered_timing": 1,
+        "old_missing_filtered50": 2,
+        "recovered_filtered50": 0
+      }
+    },
+    "P1_chords_Set3_dim": {
+      "baseline": {
+        "pitch50": {
+          "tp": 29,
+          "pred": 33,
+          "ref": 38,
+          "precision": 0.8787878787878788,
+          "recall": 0.7631578947368421,
+          "f1": 0.8169014084507042
+        },
+        "exact50": {
+          "tp": 9,
+          "pred": 33,
+          "ref": 38,
+          "precision": 0.2727272727272727,
+          "recall": 0.23684210526315788,
+          "f1": 0.2535211267605634
+        },
+        "pitch100": {
+          "tp": 31,
+          "pred": 33,
+          "ref": 38,
+          "precision": 0.9393939393939394,
+          "recall": 0.8157894736842105,
+          "f1": 0.8732394366197183
+        },
+        "exact100": {
+          "tp": 10,
+          "pred": 33,
+          "ref": 38,
+          "precision": 0.30303030303030304,
+          "recall": 0.2631578947368421,
+          "f1": 0.28169014084507044
+        },
+        "chords": [
+          13,
+          7,
+          2
+        ]
+      },
+      "new": {
+        "pitch50": {
+          "tp": 33,
+          "pred": 33,
+          "ref": 38,
+          "precision": 1.0,
+          "recall": 0.868421052631579,
+          "f1": 0.9295774647887324
+        },
+        "exact50": {
+          "tp": 10,
+          "pred": 33,
+          "ref": 38,
+          "precision": 0.30303030303030304,
+          "recall": 0.2631578947368421,
+          "f1": 0.28169014084507044
+        },
+        "pitch100": {
+          "tp": 33,
+          "pred": 33,
+          "ref": 38,
+          "precision": 1.0,
+          "recall": 0.868421052631579,
+          "f1": 0.9295774647887324
+        },
+        "exact100": {
+          "tp": 10,
+          "pred": 33,
+          "ref": 38,
+          "precision": 0.30303030303030304,
+          "recall": 0.2631578947368421,
+          "f1": 0.28169014084507044
+        },
+        "chords": [
+          13,
+          10,
+          2
+        ]
+      },
+      "pitch_ledger": {
+        "tp": 33,
+        "pred": 33,
+        "ref": 38,
+        "precision": 1.0,
+        "recall": 0.868421052631579,
+        "f1": 0.9295774647887324
+      },
+      "assignment": {
+        "optimal": true,
+        "resolved": 33,
+        "held": 0,
+        "trimmed": 0,
+        "variables": 139,
+        "conflicts": 0
+      },
+      "changes": {
+        "old_pitch_matches": 29,
+        "new_pitch_matches": 33,
+        "pitch_recovered": 4,
+        "pitch_lost": 0,
+        "old_exact_matches": 9,
+        "new_exact_matches": 10,
+        "exact_recovered": 2,
+        "exact_lost": 1,
+        "old_missing_filtered50": 5,
+        "recovered_filtered50": 3,
+        "old_missing_timing": 2,
+        "recovered_timing": 1,
+        "old_missing_absent100": 2,
+        "recovered_absent100": 0,
+        "old_missing_short": 1,
+        "recovered_short": 0
+      }
+    },
+    "P1_chords_Set4_aug": {
+      "baseline": {
+        "pitch50": {
+          "tp": 28,
+          "pred": 36,
+          "ref": 38,
+          "precision": 0.7777777777777778,
+          "recall": 0.7368421052631579,
+          "f1": 0.7567567567567568
+        },
+        "exact50": {
+          "tp": 7,
+          "pred": 36,
+          "ref": 38,
+          "precision": 0.19444444444444445,
+          "recall": 0.18421052631578946,
+          "f1": 0.1891891891891892
+        },
+        "pitch100": {
+          "tp": 34,
+          "pred": 36,
+          "ref": 38,
+          "precision": 0.9444444444444444,
+          "recall": 0.8947368421052632,
+          "f1": 0.918918918918919
+        },
+        "exact100": {
+          "tp": 13,
+          "pred": 36,
+          "ref": 38,
+          "precision": 0.3611111111111111,
+          "recall": 0.34210526315789475,
+          "f1": 0.35135135135135137
+        },
+        "chords": [
+          12,
+          7,
+          0
+        ]
+      },
+      "new": {
+        "pitch50": {
+          "tp": 31,
+          "pred": 36,
+          "ref": 38,
+          "precision": 0.8611111111111112,
+          "recall": 0.8157894736842105,
+          "f1": 0.8378378378378378
+        },
+        "exact50": {
+          "tp": 11,
+          "pred": 36,
+          "ref": 38,
+          "precision": 0.3055555555555556,
+          "recall": 0.2894736842105263,
+          "f1": 0.2972972972972973
+        },
+        "pitch100": {
+          "tp": 36,
+          "pred": 36,
+          "ref": 38,
+          "precision": 1.0,
+          "recall": 0.9473684210526315,
+          "f1": 0.972972972972973
+        },
+        "exact100": {
+          "tp": 16,
+          "pred": 36,
+          "ref": 38,
+          "precision": 0.4444444444444444,
+          "recall": 0.42105263157894735,
+          "f1": 0.43243243243243246
+        },
+        "chords": [
+          12,
+          9,
+          2
+        ]
+      },
+      "pitch_ledger": {
+        "tp": 31,
+        "pred": 36,
+        "ref": 38,
+        "precision": 0.8611111111111112,
+        "recall": 0.8157894736842105,
+        "f1": 0.8378378378378378
+      },
+      "assignment": {
+        "optimal": true,
+        "resolved": 36,
+        "held": 0,
+        "trimmed": 0,
+        "variables": 112,
+        "conflicts": 0
+      },
+      "changes": {
+        "old_pitch_matches": 28,
+        "new_pitch_matches": 31,
+        "pitch_recovered": 3,
+        "pitch_lost": 0,
+        "old_exact_matches": 7,
+        "new_exact_matches": 11,
+        "exact_recovered": 4,
+        "exact_lost": 0,
+        "old_missing_timing": 6,
+        "recovered_timing": 1,
+        "old_missing_filtered50": 2,
+        "recovered_filtered50": 2,
+        "old_missing_absent100": 2,
+        "recovered_absent100": 0,
+        "old_missing_short": 1,
+        "recovered_short": 0
+      }
+    },
+    "P1_chords_Drop3_m7": {
+      "baseline": {
+        "pitch50": {
+          "tp": 42,
+          "pred": 54,
+          "ref": 61,
+          "precision": 0.7777777777777778,
+          "recall": 0.6885245901639344,
+          "f1": 0.7304347826086957
+        },
+        "exact50": {
+          "tp": 27,
+          "pred": 54,
+          "ref": 61,
+          "precision": 0.5,
+          "recall": 0.4426229508196721,
+          "f1": 0.46956521739130436
+        },
+        "pitch100": {
+          "tp": 49,
+          "pred": 54,
+          "ref": 61,
+          "precision": 0.9074074074074074,
+          "recall": 0.8032786885245902,
+          "f1": 0.8521739130434782
+        },
+        "exact100": {
+          "tp": 33,
+          "pred": 54,
+          "ref": 61,
+          "precision": 0.6111111111111112,
+          "recall": 0.5409836065573771,
+          "f1": 0.5739130434782609
+        },
+        "chords": [
+          19,
+          6,
+          4
+        ]
+      },
+      "new": {
+        "pitch50": {
+          "tp": 45,
+          "pred": 47,
+          "ref": 61,
+          "precision": 0.9574468085106383,
+          "recall": 0.7377049180327869,
+          "f1": 0.8333333333333334
+        },
+        "exact50": {
+          "tp": 30,
+          "pred": 47,
+          "ref": 61,
+          "precision": 0.6382978723404256,
+          "recall": 0.4918032786885246,
+          "f1": 0.5555555555555556
+        },
+        "pitch100": {
+          "tp": 47,
+          "pred": 47,
+          "ref": 61,
+          "precision": 1.0,
+          "recall": 0.7704918032786885,
+          "f1": 0.8703703703703703
+        },
+        "exact100": {
+          "tp": 31,
+          "pred": 47,
+          "ref": 61,
+          "precision": 0.6595744680851063,
+          "recall": 0.5081967213114754,
+          "f1": 0.5740740740740741
+        },
+        "chords": [
+          19,
+          8,
+          5
+        ]
+      },
+      "pitch_ledger": {
+        "tp": 45,
+        "pred": 47,
+        "ref": 61,
+        "precision": 0.9574468085106383,
+        "recall": 0.7377049180327869,
+        "f1": 0.8333333333333334
+      },
+      "assignment": {
+        "optimal": true,
+        "resolved": 47,
+        "held": 0,
+        "trimmed": 0,
+        "variables": 181,
+        "conflicts": 0
+      },
+      "changes": {
+        "old_pitch_matches": 42,
+        "new_pitch_matches": 45,
+        "pitch_recovered": 5,
+        "pitch_lost": 2,
+        "old_exact_matches": 27,
+        "new_exact_matches": 30,
+        "exact_recovered": 4,
+        "exact_lost": 1,
+        "old_missing_absent100": 11,
+        "recovered_absent100": 0,
+        "old_missing_timing": 7,
+        "recovered_timing": 4,
+        "old_missing_short": 5,
+        "recovered_short": 0,
+        "old_missing_filtered50": 1,
+        "recovered_filtered50": 1
+      }
+    },
+    "P1_scales_F": {
+      "baseline": {
+        "pitch50": {
+          "tp": 73,
+          "pred": 79,
+          "ref": 79,
+          "precision": 0.9240506329113924,
+          "recall": 0.9240506329113924,
+          "f1": 0.9240506329113924
+        },
+        "exact50": {
+          "tp": 72,
+          "pred": 79,
+          "ref": 79,
+          "precision": 0.9113924050632911,
+          "recall": 0.9113924050632911,
+          "f1": 0.9113924050632911
+        },
+        "pitch100": {
+          "tp": 78,
+          "pred": 79,
+          "ref": 79,
+          "precision": 0.9873417721518988,
+          "recall": 0.9873417721518988,
+          "f1": 0.9873417721518988
+        },
+        "exact100": {
+          "tp": 77,
+          "pred": 79,
+          "ref": 79,
+          "precision": 0.9746835443037974,
+          "recall": 0.9746835443037974,
+          "f1": 0.9746835443037974
+        },
+        "chords": [
+          0,
+          0,
+          0
+        ]
+      },
+      "new": {
+        "pitch50": {
+          "tp": 73,
+          "pred": 78,
+          "ref": 79,
+          "precision": 0.9358974358974359,
+          "recall": 0.9240506329113924,
+          "f1": 0.9299363057324841
+        },
+        "exact50": {
+          "tp": 73,
+          "pred": 78,
+          "ref": 79,
+          "precision": 0.9358974358974359,
+          "recall": 0.9240506329113924,
+          "f1": 0.9299363057324841
+        },
+        "pitch100": {
+          "tp": 78,
+          "pred": 78,
+          "ref": 79,
+          "precision": 1.0,
+          "recall": 0.9873417721518988,
+          "f1": 0.9936305732484076
+        },
+        "exact100": {
+          "tp": 78,
+          "pred": 78,
+          "ref": 79,
+          "precision": 1.0,
+          "recall": 0.9873417721518988,
+          "f1": 0.9936305732484076
+        },
+        "chords": [
+          0,
+          0,
+          0
+        ]
+      },
+      "pitch_ledger": {
+        "tp": 73,
+        "pred": 78,
+        "ref": 79,
+        "precision": 0.9358974358974359,
+        "recall": 0.9240506329113924,
+        "f1": 0.9299363057324841
+      },
+      "assignment": {
+        "optimal": true,
+        "resolved": 78,
+        "held": 0,
+        "trimmed": 0,
+        "variables": 270,
+        "conflicts": 0
+      },
+      "changes": {
+        "old_pitch_matches": 73,
+        "new_pitch_matches": 73,
+        "pitch_recovered": 0,
+        "pitch_lost": 0,
+        "old_exact_matches": 72,
+        "new_exact_matches": 73,
+        "exact_recovered": 1,
+        "exact_lost": 0,
+        "old_missing_timing": 5,
+        "recovered_timing": 0,
+        "old_missing_absent100": 1,
+        "recovered_absent100": 0,
+        "old_missing_short": 1,
+        "recovered_short": 0
+      }
+    },
+    "P2_chords_Set1_m7b5": {
+      "baseline": {
+        "pitch50": {
+          "tp": 39,
+          "pred": 41,
+          "ref": 48,
+          "precision": 0.9512195121951219,
+          "recall": 0.8125,
+          "f1": 0.8764044943820225
+        },
+        "exact50": {
+          "tp": 27,
+          "pred": 41,
+          "ref": 48,
+          "precision": 0.6585365853658537,
+          "recall": 0.5625,
+          "f1": 0.6067415730337079
+        },
+        "pitch100": {
+          "tp": 40,
+          "pred": 41,
+          "ref": 48,
+          "precision": 0.975609756097561,
+          "recall": 0.8333333333333334,
+          "f1": 0.898876404494382
+        },
+        "exact100": {
+          "tp": 28,
+          "pred": 41,
+          "ref": 48,
+          "precision": 0.6829268292682927,
+          "recall": 0.5833333333333334,
+          "f1": 0.6292134831460674
+        },
+        "chords": [
+          14,
+          9,
+          5
+        ]
+      },
+      "new": {
+        "pitch50": {
+          "tp": 42,
+          "pred": 45,
+          "ref": 48,
+          "precision": 0.9333333333333333,
+          "recall": 0.875,
+          "f1": 0.9032258064516129
+        },
+        "exact50": {
+          "tp": 35,
+          "pred": 45,
+          "ref": 48,
+          "precision": 0.7777777777777778,
+          "recall": 0.7291666666666666,
+          "f1": 0.7526881720430108
+        },
+        "pitch100": {
+          "tp": 45,
+          "pred": 45,
+          "ref": 48,
+          "precision": 1.0,
+          "recall": 0.9375,
+          "f1": 0.967741935483871
+        },
+        "exact100": {
+          "tp": 37,
+          "pred": 45,
+          "ref": 48,
+          "precision": 0.8222222222222222,
+          "recall": 0.7708333333333334,
+          "f1": 0.7956989247311828
+        },
+        "chords": [
+          14,
+          11,
+          9
+        ]
+      },
+      "pitch_ledger": {
+        "tp": 42,
+        "pred": 45,
+        "ref": 48,
+        "precision": 0.9333333333333333,
+        "recall": 0.875,
+        "f1": 0.9032258064516129
+      },
+      "assignment": {
+        "optimal": true,
+        "resolved": 45,
+        "held": 0,
+        "trimmed": 0,
+        "variables": 190,
+        "conflicts": 0
+      },
+      "changes": {
+        "old_pitch_matches": 39,
+        "new_pitch_matches": 42,
+        "pitch_recovered": 6,
+        "pitch_lost": 3,
+        "old_exact_matches": 27,
+        "new_exact_matches": 35,
+        "exact_recovered": 11,
+        "exact_lost": 3,
+        "old_missing_filtered50": 8,
+        "recovered_filtered50": 6,
+        "old_missing_timing": 1,
+        "recovered_timing": 0
+      }
+    },
+    "P2_chords_Set2_7": {
+      "baseline": {
+        "pitch50": {
+          "tp": 44,
+          "pred": 45,
+          "ref": 46,
+          "precision": 0.9777777777777777,
+          "recall": 0.9565217391304348,
+          "f1": 0.967032967032967
+        },
+        "exact50": {
+          "tp": 32,
+          "pred": 45,
+          "ref": 46,
+          "precision": 0.7111111111111111,
+          "recall": 0.6956521739130435,
+          "f1": 0.7032967032967034
+        },
+        "pitch100": {
+          "tp": 44,
+          "pred": 45,
+          "ref": 46,
+          "precision": 0.9777777777777777,
+          "recall": 0.9565217391304348,
+          "f1": 0.967032967032967
+        },
+        "exact100": {
+          "tp": 32,
+          "pred": 45,
+          "ref": 46,
+          "precision": 0.7111111111111111,
+          "recall": 0.6956521739130435,
+          "f1": 0.7032967032967034
+        },
+        "chords": [
+          15,
+          14,
+          8
+        ]
+      },
+      "new": {
+        "pitch50": {
+          "tp": 43,
+          "pred": 43,
+          "ref": 46,
+          "precision": 1.0,
+          "recall": 0.9347826086956522,
+          "f1": 0.9662921348314607
+        },
+        "exact50": {
+          "tp": 35,
+          "pred": 43,
+          "ref": 46,
+          "precision": 0.813953488372093,
+          "recall": 0.7608695652173914,
+          "f1": 0.7865168539325843
+        },
+        "pitch100": {
+          "tp": 43,
+          "pred": 43,
+          "ref": 46,
+          "precision": 1.0,
+          "recall": 0.9347826086956522,
+          "f1": 0.9662921348314607
+        },
+        "exact100": {
+          "tp": 35,
+          "pred": 43,
+          "ref": 46,
+          "precision": 0.813953488372093,
+          "recall": 0.7608695652173914,
+          "f1": 0.7865168539325843
+        },
+        "chords": [
+          15,
+          13,
+          9
+        ]
+      },
+      "pitch_ledger": {
+        "tp": 43,
+        "pred": 43,
+        "ref": 46,
+        "precision": 1.0,
+        "recall": 0.9347826086956522,
+        "f1": 0.9662921348314607
+      },
+      "assignment": {
+        "optimal": true,
+        "resolved": 43,
+        "held": 0,
+        "trimmed": 0,
+        "variables": 175,
+        "conflicts": 0
+      },
+      "changes": {
+        "old_pitch_matches": 44,
+        "new_pitch_matches": 43,
+        "pitch_recovered": 0,
+        "pitch_lost": 1,
+        "old_exact_matches": 32,
+        "new_exact_matches": 35,
+        "exact_recovered": 3,
+        "exact_lost": 0,
+        "old_missing_filtered50": 2,
+        "recovered_filtered50": 0
+      }
+    },
+    "P2_chords_Set3_dim": {
+      "baseline": {
+        "pitch50": {
+          "tp": 34,
+          "pred": 35,
+          "ref": 35,
+          "precision": 0.9714285714285714,
+          "recall": 0.9714285714285714,
+          "f1": 0.9714285714285714
+        },
+        "exact50": {
+          "tp": 22,
+          "pred": 35,
+          "ref": 35,
+          "precision": 0.6285714285714286,
+          "recall": 0.6285714285714286,
+          "f1": 0.6285714285714286
+        },
+        "pitch100": {
+          "tp": 34,
+          "pred": 35,
+          "ref": 35,
+          "precision": 0.9714285714285714,
+          "recall": 0.9714285714285714,
+          "f1": 0.9714285714285714
+        },
+        "exact100": {
+          "tp": 22,
+          "pred": 35,
+          "ref": 35,
+          "precision": 0.6285714285714286,
+          "recall": 0.6285714285714286,
+          "f1": 0.6285714285714286
+        },
+        "chords": [
+          11,
+          10,
+          4
+        ]
+      },
+      "new": {
+        "pitch50": {
+          "tp": 35,
+          "pred": 36,
+          "ref": 35,
+          "precision": 0.9722222222222222,
+          "recall": 1.0,
+          "f1": 0.9859154929577465
+        },
+        "exact50": {
+          "tp": 20,
+          "pred": 36,
+          "ref": 35,
+          "precision": 0.5555555555555556,
+          "recall": 0.5714285714285714,
+          "f1": 0.5633802816901409
+        },
+        "pitch100": {
+          "tp": 35,
+          "pred": 36,
+          "ref": 35,
+          "precision": 0.9722222222222222,
+          "recall": 1.0,
+          "f1": 0.9859154929577465
+        },
+        "exact100": {
+          "tp": 20,
+          "pred": 36,
+          "ref": 35,
+          "precision": 0.5555555555555556,
+          "recall": 0.5714285714285714,
+          "f1": 0.5633802816901409
+        },
+        "chords": [
+          11,
+          11,
+          5
+        ]
+      },
+      "pitch_ledger": {
+        "tp": 35,
+        "pred": 36,
+        "ref": 35,
+        "precision": 0.9722222222222222,
+        "recall": 1.0,
+        "f1": 0.9859154929577465
+      },
+      "assignment": {
+        "optimal": true,
+        "resolved": 36,
+        "held": 0,
+        "trimmed": 0,
+        "variables": 155,
+        "conflicts": 0
+      },
+      "changes": {
+        "old_pitch_matches": 34,
+        "new_pitch_matches": 35,
+        "pitch_recovered": 1,
+        "pitch_lost": 0,
+        "old_exact_matches": 22,
+        "new_exact_matches": 20,
+        "exact_recovered": 1,
+        "exact_lost": 3,
+        "old_missing_filtered50": 1,
+        "recovered_filtered50": 1
+      }
+    },
+    "P2_chords_Set4_aug": {
+      "baseline": {
+        "pitch50": {
+          "tp": 33,
+          "pred": 33,
+          "ref": 36,
+          "precision": 1.0,
+          "recall": 0.9166666666666666,
+          "f1": 0.9565217391304348
+        },
+        "exact50": {
+          "tp": 21,
+          "pred": 33,
+          "ref": 36,
+          "precision": 0.6363636363636364,
+          "recall": 0.5833333333333334,
+          "f1": 0.6086956521739131
+        },
+        "pitch100": {
+          "tp": 33,
+          "pred": 33,
+          "ref": 36,
+          "precision": 1.0,
+          "recall": 0.9166666666666666,
+          "f1": 0.9565217391304348
+        },
+        "exact100": {
+          "tp": 21,
+          "pred": 33,
+          "ref": 36,
+          "precision": 0.6363636363636364,
+          "recall": 0.5833333333333334,
+          "f1": 0.6086956521739131
+        },
+        "chords": [
+          11,
+          10,
+          6
+        ]
+      },
+      "new": {
+        "pitch50": {
+          "tp": 36,
+          "pred": 36,
+          "ref": 36,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "exact50": {
+          "tp": 24,
+          "pred": 36,
+          "ref": 36,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666
+        },
+        "pitch100": {
+          "tp": 36,
+          "pred": 36,
+          "ref": 36,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "exact100": {
+          "tp": 24,
+          "pred": 36,
+          "ref": 36,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666
+        },
+        "chords": [
+          11,
+          11,
+          7
+        ]
+      },
+      "pitch_ledger": {
+        "tp": 36,
+        "pred": 36,
+        "ref": 36,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "assignment": {
+        "optimal": true,
+        "resolved": 36,
+        "held": 0,
+        "trimmed": 0,
+        "variables": 112,
+        "conflicts": 0
+      },
+      "changes": {
+        "old_pitch_matches": 33,
+        "new_pitch_matches": 36,
+        "pitch_recovered": 3,
+        "pitch_lost": 0,
+        "old_exact_matches": 21,
+        "new_exact_matches": 24,
+        "exact_recovered": 3,
+        "exact_lost": 0,
+        "old_missing_filtered50": 3,
+        "recovered_filtered50": 3
+      }
+    },
+    "P2_chords_Drop3_m7": {
+      "baseline": {
+        "pitch50": {
+          "tp": 22,
+          "pred": 45,
+          "ref": 48,
+          "precision": 0.4888888888888889,
+          "recall": 0.4583333333333333,
+          "f1": 0.4731182795698925
+        },
+        "exact50": {
+          "tp": 19,
+          "pred": 45,
+          "ref": 48,
+          "precision": 0.4222222222222222,
+          "recall": 0.3958333333333333,
+          "f1": 0.40860215053763443
+        },
+        "pitch100": {
+          "tp": 38,
+          "pred": 45,
+          "ref": 48,
+          "precision": 0.8444444444444444,
+          "recall": 0.7916666666666666,
+          "f1": 0.8172043010752689
+        },
+        "exact100": {
+          "tp": 31,
+          "pred": 45,
+          "ref": 48,
+          "precision": 0.6888888888888889,
+          "recall": 0.6458333333333334,
+          "f1": 0.6666666666666666
+        },
+        "chords": [
+          14,
+          3,
+          3
+        ]
+      },
+      "new": {
+        "pitch50": {
+          "tp": 21,
+          "pred": 44,
+          "ref": 48,
+          "precision": 0.4772727272727273,
+          "recall": 0.4375,
+          "f1": 0.45652173913043476
+        },
+        "exact50": {
+          "tp": 19,
+          "pred": 44,
+          "ref": 48,
+          "precision": 0.4318181818181818,
+          "recall": 0.3958333333333333,
+          "f1": 0.41304347826086957
+        },
+        "pitch100": {
+          "tp": 38,
+          "pred": 44,
+          "ref": 48,
+          "precision": 0.8636363636363636,
+          "recall": 0.7916666666666666,
+          "f1": 0.8260869565217391
+        },
+        "exact100": {
+          "tp": 32,
+          "pred": 44,
+          "ref": 48,
+          "precision": 0.7272727272727273,
+          "recall": 0.6666666666666666,
+          "f1": 0.6956521739130435
+        },
+        "chords": [
+          14,
+          2,
+          2
+        ]
+      },
+      "pitch_ledger": {
+        "tp": 21,
+        "pred": 44,
+        "ref": 48,
+        "precision": 0.4772727272727273,
+        "recall": 0.4375,
+        "f1": 0.45652173913043476
+      },
+      "assignment": {
+        "optimal": true,
+        "resolved": 44,
+        "held": 0,
+        "trimmed": 0,
+        "variables": 168,
+        "conflicts": 0
+      },
+      "changes": {
+        "old_pitch_matches": 22,
+        "new_pitch_matches": 21,
+        "pitch_recovered": 2,
+        "pitch_lost": 3,
+        "old_exact_matches": 19,
+        "new_exact_matches": 19,
+        "exact_recovered": 1,
+        "exact_lost": 1,
+        "old_missing_filtered50": 8,
+        "recovered_filtered50": 2,
+        "old_missing_timing": 16,
+        "recovered_timing": 0,
+        "old_missing_candidate50to100": 2,
+        "recovered_candidate50to100": 0
+      }
+    },
+    "P2_scales_F": {
+      "baseline": {
+        "pitch50": {
+          "tp": 71,
+          "pred": 77,
+          "ref": 79,
+          "precision": 0.922077922077922,
+          "recall": 0.8987341772151899,
+          "f1": 0.9102564102564102
+        },
+        "exact50": {
+          "tp": 58,
+          "pred": 77,
+          "ref": 79,
+          "precision": 0.7532467532467533,
+          "recall": 0.7341772151898734,
+          "f1": 0.7435897435897436
+        },
+        "pitch100": {
+          "tp": 77,
+          "pred": 77,
+          "ref": 79,
+          "precision": 1.0,
+          "recall": 0.9746835443037974,
+          "f1": 0.9871794871794872
+        },
+        "exact100": {
+          "tp": 64,
+          "pred": 77,
+          "ref": 79,
+          "precision": 0.8311688311688312,
+          "recall": 0.810126582278481,
+          "f1": 0.8205128205128205
+        },
+        "chords": [
+          1,
+          0,
+          0
+        ]
+      },
+      "new": {
+        "pitch50": {
+          "tp": 72,
+          "pred": 78,
+          "ref": 79,
+          "precision": 0.9230769230769231,
+          "recall": 0.9113924050632911,
+          "f1": 0.9171974522292994
+        },
+        "exact50": {
+          "tp": 62,
+          "pred": 78,
+          "ref": 79,
+          "precision": 0.7948717948717948,
+          "recall": 0.7848101265822784,
+          "f1": 0.7898089171974523
+        },
+        "pitch100": {
+          "tp": 77,
+          "pred": 78,
+          "ref": 79,
+          "precision": 0.9871794871794872,
+          "recall": 0.9746835443037974,
+          "f1": 0.9808917197452229
+        },
+        "exact100": {
+          "tp": 68,
+          "pred": 78,
+          "ref": 79,
+          "precision": 0.8717948717948718,
+          "recall": 0.8607594936708861,
+          "f1": 0.8662420382165605
+        },
+        "chords": [
+          1,
+          0,
+          0
+        ]
+      },
+      "pitch_ledger": {
+        "tp": 72,
+        "pred": 78,
+        "ref": 79,
+        "precision": 0.9230769230769231,
+        "recall": 0.9113924050632911,
+        "f1": 0.9171974522292994
+      },
+      "assignment": {
+        "optimal": true,
+        "resolved": 78,
+        "held": 0,
+        "trimmed": 0,
+        "variables": 270,
+        "conflicts": 0
+      },
+      "changes": {
+        "old_pitch_matches": 71,
+        "new_pitch_matches": 72,
+        "pitch_recovered": 2,
+        "pitch_lost": 1,
+        "old_exact_matches": 58,
+        "new_exact_matches": 62,
+        "exact_recovered": 7,
+        "exact_lost": 3,
+        "old_missing_timing": 6,
+        "recovered_timing": 1,
+        "old_missing_filtered50": 2,
+        "recovered_filtered50": 1,
+        "old_missing_short": 1,
+        "recovered_short": 1
+      }
+    }
+  },
+  "aggregate": {
+    "all": {
+      "baseline": {
+        "pitch50": {
+          "tp": 501,
+          "pred": 570,
+          "ref": 599,
+          "precision": 0.8789473684210526,
+          "recall": 0.8363939899833055,
+          "f1": 0.8571428571428571
+        },
+        "exact50": {
+          "tp": 367,
+          "pred": 570,
+          "ref": 599,
+          "precision": 0.643859649122807,
+          "recall": 0.6126878130217028,
+          "f1": 0.6278870829769033
+        },
+        "pitch100": {
+          "tp": 545,
+          "pred": 570,
+          "ref": 599,
+          "precision": 0.956140350877193,
+          "recall": 0.9098497495826378,
+          "f1": 0.932420872540633
+        },
+        "exact100": {
+          "tp": 404,
+          "pred": 570,
+          "ref": 599,
+          "precision": 0.7087719298245614,
+          "recall": 0.674457429048414,
+          "f1": 0.6911890504704876
+        },
+        "chords": [
+          143,
+          94,
+          54
+        ]
+      },
+      "new": {
+        "pitch50": {
+          "tp": 517,
+          "pred": 564,
+          "ref": 599,
+          "precision": 0.9166666666666666,
+          "recall": 0.8631051752921536,
+          "f1": 0.8890799656061908
+        },
+        "exact50": {
+          "tp": 391,
+          "pred": 564,
+          "ref": 599,
+          "precision": 0.6932624113475178,
+          "recall": 0.6527545909849749,
+          "f1": 0.6723989681857265
+        },
+        "pitch100": {
+          "tp": 554,
+          "pred": 564,
+          "ref": 599,
+          "precision": 0.9822695035460993,
+          "recall": 0.9248747913188647,
+          "f1": 0.9527085124677558
+        },
+        "exact100": {
+          "tp": 423,
+          "pred": 564,
+          "ref": 599,
+          "precision": 0.75,
+          "recall": 0.7061769616026711,
+          "f1": 0.7274290627687017
+        },
+        "chords": [
+          143,
+          103,
+          63
+        ]
+      },
+      "pitch_ledger": {
+        "tp": 517,
+        "pred": 564,
+        "ref": 599,
+        "precision": 0.9166666666666666,
+        "recall": 0.8631051752921536,
+        "f1": 0.8890799656061908
+      },
+      "assignment": {
+        "optimal": 12,
+        "resolved": 564,
+        "held": 0,
+        "trimmed": 0,
+        "variables": 2135,
+        "conflicts": 0
+      }
+    },
+    "P1": {
+      "baseline": {
+        "pitch50": {
+          "tp": 258,
+          "pred": 294,
+          "ref": 307,
+          "precision": 0.8775510204081632,
+          "recall": 0.8403908794788274,
+          "f1": 0.8585690515806988
+        },
+        "exact50": {
+          "tp": 188,
+          "pred": 294,
+          "ref": 307,
+          "precision": 0.6394557823129252,
+          "recall": 0.6123778501628665,
+          "f1": 0.6256239600665557
+        },
+        "pitch100": {
+          "tp": 279,
+          "pred": 294,
+          "ref": 307,
+          "precision": 0.9489795918367347,
+          "recall": 0.9087947882736156,
+          "f1": 0.9284525790349417
+        },
+        "exact100": {
+          "tp": 206,
+          "pred": 294,
+          "ref": 307,
+          "precision": 0.7006802721088435,
+          "recall": 0.6710097719869706,
+          "f1": 0.6855241264559068
+        },
+        "chords": [
+          77,
+          48,
+          28
+        ]
+      },
+      "new": {
+        "pitch50": {
+          "tp": 268,
+          "pred": 282,
+          "ref": 307,
+          "precision": 0.950354609929078,
+          "recall": 0.8729641693811075,
+          "f1": 0.9100169779286927
+        },
+        "exact50": {
+          "tp": 196,
+          "pred": 282,
+          "ref": 307,
+          "precision": 0.6950354609929078,
+          "recall": 0.6384364820846905,
+          "f1": 0.66553480475382
+        },
+        "pitch100": {
+          "tp": 280,
+          "pred": 282,
+          "ref": 307,
+          "precision": 0.9929078014184397,
+          "recall": 0.9120521172638436,
+          "f1": 0.9507640067911715
+        },
+        "exact100": {
+          "tp": 207,
+          "pred": 282,
+          "ref": 307,
+          "precision": 0.7340425531914894,
+          "recall": 0.6742671009771987,
+          "f1": 0.7028862478777589
+        },
+        "chords": [
+          77,
+          55,
+          31
+        ]
+      },
+      "pitch_ledger": {
+        "tp": 268,
+        "pred": 282,
+        "ref": 307,
+        "precision": 0.950354609929078,
+        "recall": 0.8729641693811075,
+        "f1": 0.9100169779286927
+      },
+      "assignment": {
+        "optimal": 6,
+        "resolved": 282,
+        "held": 0,
+        "trimmed": 0,
+        "variables": 1065,
+        "conflicts": 0
+      }
+    },
+    "P2": {
+      "baseline": {
+        "pitch50": {
+          "tp": 243,
+          "pred": 276,
+          "ref": 292,
+          "precision": 0.8804347826086957,
+          "recall": 0.8321917808219178,
+          "f1": 0.8556338028169014
+        },
+        "exact50": {
+          "tp": 179,
+          "pred": 276,
+          "ref": 292,
+          "precision": 0.6485507246376812,
+          "recall": 0.613013698630137,
+          "f1": 0.6302816901408451
+        },
+        "pitch100": {
+          "tp": 266,
+          "pred": 276,
+          "ref": 292,
+          "precision": 0.9637681159420289,
+          "recall": 0.910958904109589,
+          "f1": 0.9366197183098591
+        },
+        "exact100": {
+          "tp": 198,
+          "pred": 276,
+          "ref": 292,
+          "precision": 0.717391304347826,
+          "recall": 0.678082191780822,
+          "f1": 0.6971830985915493
+        },
+        "chords": [
+          66,
+          46,
+          26
+        ]
+      },
+      "new": {
+        "pitch50": {
+          "tp": 249,
+          "pred": 282,
+          "ref": 292,
+          "precision": 0.8829787234042553,
+          "recall": 0.8527397260273972,
+          "f1": 0.867595818815331
+        },
+        "exact50": {
+          "tp": 195,
+          "pred": 282,
+          "ref": 292,
+          "precision": 0.6914893617021277,
+          "recall": 0.6678082191780822,
+          "f1": 0.6794425087108014
+        },
+        "pitch100": {
+          "tp": 274,
+          "pred": 282,
+          "ref": 292,
+          "precision": 0.9716312056737588,
+          "recall": 0.9383561643835616,
+          "f1": 0.9547038327526133
+        },
+        "exact100": {
+          "tp": 216,
+          "pred": 282,
+          "ref": 292,
+          "precision": 0.7659574468085106,
+          "recall": 0.7397260273972602,
+          "f1": 0.7526132404181185
+        },
+        "chords": [
+          66,
+          48,
+          32
+        ]
+      },
+      "pitch_ledger": {
+        "tp": 249,
+        "pred": 282,
+        "ref": 292,
+        "precision": 0.8829787234042553,
+        "recall": 0.8527397260273972,
+        "f1": 0.867595818815331
+      },
+      "assignment": {
+        "optimal": 6,
+        "resolved": 282,
+        "held": 0,
+        "trimmed": 0,
+        "variables": 1070,
+        "conflicts": 0
+      }
+    },
+    "chords": {
+      "baseline": {
+        "pitch50": {
+          "tp": 357,
+          "pred": 414,
+          "ref": 441,
+          "precision": 0.8623188405797102,
+          "recall": 0.8095238095238095,
+          "f1": 0.8350877192982457
+        },
+        "exact50": {
+          "tp": 237,
+          "pred": 414,
+          "ref": 441,
+          "precision": 0.572463768115942,
+          "recall": 0.5374149659863946,
+          "f1": 0.5543859649122806
+        },
+        "pitch100": {
+          "tp": 390,
+          "pred": 414,
+          "ref": 441,
+          "precision": 0.9420289855072463,
+          "recall": 0.8843537414965986,
+          "f1": 0.9122807017543859
+        },
+        "exact100": {
+          "tp": 263,
+          "pred": 414,
+          "ref": 441,
+          "precision": 0.6352657004830918,
+          "recall": 0.5963718820861678,
+          "f1": 0.6152046783625731
+        },
+        "chords": [
+          142,
+          94,
+          54
+        ]
+      },
+      "new": {
+        "pitch50": {
+          "tp": 372,
+          "pred": 408,
+          "ref": 441,
+          "precision": 0.9117647058823529,
+          "recall": 0.8435374149659864,
+          "f1": 0.8763250883392226
+        },
+        "exact50": {
+          "tp": 256,
+          "pred": 408,
+          "ref": 441,
+          "precision": 0.6274509803921569,
+          "recall": 0.5804988662131519,
+          "f1": 0.6030624263839811
+        },
+        "pitch100": {
+          "tp": 399,
+          "pred": 408,
+          "ref": 441,
+          "precision": 0.9779411764705882,
+          "recall": 0.9047619047619048,
+          "f1": 0.9399293286219081
+        },
+        "exact100": {
+          "tp": 277,
+          "pred": 408,
+          "ref": 441,
+          "precision": 0.678921568627451,
+          "recall": 0.6281179138321995,
+          "f1": 0.6525323910482921
+        },
+        "chords": [
+          142,
+          103,
+          63
+        ]
+      },
+      "pitch_ledger": {
+        "tp": 372,
+        "pred": 408,
+        "ref": 441,
+        "precision": 0.9117647058823529,
+        "recall": 0.8435374149659864,
+        "f1": 0.8763250883392226
+      },
+      "assignment": {
+        "optimal": 10,
+        "resolved": 408,
+        "held": 0,
+        "trimmed": 0,
+        "variables": 1595,
+        "conflicts": 0
+      }
+    },
+    "scales": {
+      "baseline": {
+        "pitch50": {
+          "tp": 144,
+          "pred": 156,
+          "ref": 158,
+          "precision": 0.9230769230769231,
+          "recall": 0.9113924050632911,
+          "f1": 0.9171974522292994
+        },
+        "exact50": {
+          "tp": 130,
+          "pred": 156,
+          "ref": 158,
+          "precision": 0.8333333333333334,
+          "recall": 0.8227848101265823,
+          "f1": 0.8280254777070064
+        },
+        "pitch100": {
+          "tp": 155,
+          "pred": 156,
+          "ref": 158,
+          "precision": 0.9935897435897436,
+          "recall": 0.9810126582278481,
+          "f1": 0.9872611464968153
+        },
+        "exact100": {
+          "tp": 141,
+          "pred": 156,
+          "ref": 158,
+          "precision": 0.9038461538461539,
+          "recall": 0.8924050632911392,
+          "f1": 0.8980891719745223
+        },
+        "chords": [
+          1,
+          0,
+          0
+        ]
+      },
+      "new": {
+        "pitch50": {
+          "tp": 145,
+          "pred": 156,
+          "ref": 158,
+          "precision": 0.9294871794871795,
+          "recall": 0.9177215189873418,
+          "f1": 0.9235668789808917
+        },
+        "exact50": {
+          "tp": 135,
+          "pred": 156,
+          "ref": 158,
+          "precision": 0.8653846153846154,
+          "recall": 0.8544303797468354,
+          "f1": 0.8598726114649682
+        },
+        "pitch100": {
+          "tp": 155,
+          "pred": 156,
+          "ref": 158,
+          "precision": 0.9935897435897436,
+          "recall": 0.9810126582278481,
+          "f1": 0.9872611464968153
+        },
+        "exact100": {
+          "tp": 146,
+          "pred": 156,
+          "ref": 158,
+          "precision": 0.9358974358974359,
+          "recall": 0.9240506329113924,
+          "f1": 0.9299363057324841
+        },
+        "chords": [
+          1,
+          0,
+          0
+        ]
+      },
+      "pitch_ledger": {
+        "tp": 145,
+        "pred": 156,
+        "ref": 158,
+        "precision": 0.9294871794871795,
+        "recall": 0.9177215189873418,
+        "f1": 0.9235668789808917
+      },
+      "assignment": {
+        "optimal": 2,
+        "resolved": 156,
+        "held": 0,
+        "trimmed": 0,
+        "variables": 540,
+        "conflicts": 0
+      }
+    }
+  },
+  "changes": {
+    "old_pitch_matches": 501,
+    "new_pitch_matches": 517,
+    "pitch_recovered": 29,
+    "pitch_lost": 13,
+    "old_exact_matches": 367,
+    "new_exact_matches": 391,
+    "exact_recovered": 42,
+    "exact_lost": 18,
+    "old_missing_filtered50": 36,
+    "recovered_filtered50": 21,
+    "old_missing_timing": 44,
+    "recovered_timing": 8,
+    "old_missing_absent100": 16,
+    "recovered_absent100": 0,
+    "old_missing_short": 9,
+    "recovered_short": 1,
+    "old_missing_candidate50to100": 2,
+    "recovered_candidate50to100": 0
+  }
+}

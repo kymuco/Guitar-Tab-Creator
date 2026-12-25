@@ -1,0 +1,126 @@
+{
+  "protocol": "Numerical max of two isolated same-pitch real visual evidence vectors; no combined or simultaneous recording. Prior dev only threshold choice; previous fresh clips now repeated diagnostics. Candidate pitch must be heard independently in both samples. Five quantile pairings per matching pitch. Gate <=5% false multi and maximize mono exact on dev. No product change.",
+  "arms": {
+    "240_sample_200_snr": {
+      "blocked": "no nontrivial threshold met 5% false multi gate",
+      "lowest_false_multi_threshold": 1.0,
+      "development_mono": {
+        "total": 739,
+        "true": 490,
+        "exact": 453,
+        "false_multi": 37,
+        "extras": 37,
+        "no_result": 249
+      },
+      "exploratory_not_accepted_fresh_mono": {
+        "total": 363,
+        "true": 157,
+        "exact": 157,
+        "false_multi": 0,
+        "extras": 0,
+        "no_result": 206
+      },
+      "exploratory_not_accepted_feature_pairs": {
+        "pitch_pairs": 8,
+        "windows": 40,
+        "both": 3,
+        "exact": 3,
+        "extra": 0,
+        "one": 3,
+        "none": 34,
+        "pairs_any": 1,
+        "pairs_majority": 1
+      }
+    },
+    "120_sample_200_snr": {
+      "threshold": 0.7,
+      "development_mono": {
+        "total": 739,
+        "true": 415,
+        "exact": 380,
+        "false_multi": 35,
+        "extras": 36,
+        "no_result": 323
+      },
+      "fresh_mono": {
+        "total": 363,
+        "true": 159,
+        "exact": 158,
+        "false_multi": 1,
+        "extras": 3,
+        "no_result": 202
+      },
+      "feature_pairs": {
+        "pitch_pairs": 8,
+        "windows": 40,
+        "both": 5,
+        "exact": 5,
+        "extra": 0,
+        "one": 3,
+        "none": 32,
+        "pairs_any": 2,
+        "pairs_majority": 1
+      }
+    },
+    "60_sample_200_snr": {
+      "threshold": 0.75,
+      "development_mono": {
+        "total": 739,
+        "true": 320,
+        "exact": 285,
+        "false_multi": 35,
+        "extras": 36,
+        "no_result": 418
+      },
+      "fresh_mono": {
+        "total": 363,
+        "true": 91,
+        "exact": 91,
+        "false_multi": 0,
+        "extras": 2,
+        "no_result": 270
+      },
+      "feature_pairs": {
+        "pitch_pairs": 8,
+        "windows": 40,
+        "both": 0,
+        "exact": 0,
+        "extra": 0,
+        "one": 5,
+        "none": 35,
+        "pairs_any": 0,
+        "pairs_majority": 0
+      }
+    },
+    "60_box_200_snr": {
+      "threshold": 0.49999999999999994,
+      "development_mono": {
+        "total": 739,
+        "true": 257,
+        "exact": 226,
+        "false_multi": 31,
+        "extras": 42,
+        "no_result": 478
+      },
+      "fresh_mono": {
+        "total": 363,
+        "true": 104,
+        "exact": 93,
+        "false_multi": 11,
+        "extras": 16,
+        "no_result": 256
+      },
+      "feature_pairs": {
+        "pitch_pairs": 8,
+        "windows": 40,
+        "both": 3,
+        "exact": 2,
+        "extra": 2,
+        "one": 6,
+        "none": 31,
+        "pairs_any": 2,
+        "pairs_majority": 0
+      }
+    }
+  }
+}

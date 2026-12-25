@@ -1,0 +1,50 @@
+{
+  "P1_chords_Set1_aug": {
+    "player": "P1",
+    "kind": "chords_Set1_aug"
+  },
+  "P1_chords_Set2_dim": {
+    "player": "P1",
+    "kind": "chords_Set2_dim"
+  },
+  "P1_chords_Set3_maj": {
+    "player": "P1",
+    "kind": "chords_Set3_maj"
+  },
+  "P1_chords_Set4_min": {
+    "player": "P1",
+    "kind": "chords_Set4_min"
+  },
+  "P1_chords_Drop3_7": {
+    "player": "P1",
+    "kind": "chords_Drop3_7"
+  },
+  "P1_scales_C": {
+    "player": "P1",
+    "kind": "scales_C"
+  },
+  "P2_chords_Set1_aug": {
+    "player": "P2",
+    "kind": "chords_Set1_aug"
+  },
+  "P2_chords_Set2_dim": {
+    "player": "P2",
+    "kind": "chords_Set2_dim"
+  },
+  "P2_chords_Set3_maj": {
+    "player": "P2",
+    "kind": "chords_Set3_maj"
+  },
+  "P2_chords_Set4_min": {
+    "player": "P2",
+    "kind": "chords_Set4_min"
+  },
+  "P2_chords_Drop3_7": {
+    "player": "P2",
+    "kind": "chords_Drop3_7"
+  },
+  "P2_scales_C": {
+    "player": "P2",
+    "kind": "scales_C"
+  }
+}

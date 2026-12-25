@@ -1,0 +1,28 @@
+{
+  "cal": [
+    "P1_scales_A",
+    "P2_scales_A"
+  ],
+  "dev": [
+    "P1_chords_Set1_maj",
+    "P1_chords_Set2_min",
+    "P1_chords_Set2_Maj7",
+    "P1_chords_Drop3_m7b5",
+    "P1_chords_Set3_min",
+    "P1_scales_Eb"
+  ],
+  "test": [
+    "P1_chords_Set1_aug",
+    "P1_chords_Set2_dim",
+    "P1_chords_Set3_maj",
+    "P1_chords_Set4_min",
+    "P1_chords_Drop3_7",
+    "P1_scales_C",
+    "P2_chords_Set1_aug",
+    "P2_chords_Set2_dim",
+    "P2_chords_Set3_maj",
+    "P2_chords_Set4_min",
+    "P2_chords_Drop3_7",
+    "P2_scales_C"
+  ]
+}

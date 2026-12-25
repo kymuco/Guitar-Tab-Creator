@@ -1,0 +1,26 @@
+{
+  "base": {
+    "tp": 154,
+    "pred": 253,
+    "ref": 279,
+    "precision": 0.6086956521739131,
+    "recall": 0.5519713261648745,
+    "f1": 0.5789473684210527
+  },
+  "personal": {
+    "tp": 186,
+    "pred": 253,
+    "ref": 279,
+    "precision": 0.7351778656126482,
+    "recall": 0.6666666666666666,
+    "f1": 0.6992481203007519
+  },
+  "status": [
+    "calibrated",
+    "calibrated",
+    "calibrated",
+    "calibrated",
+    "calibrated",
+    "calibrated"
+  ]
+}

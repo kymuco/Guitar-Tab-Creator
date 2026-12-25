@@ -1,0 +1,780 @@
+{
+  "selection": {
+    "protocol": "All seven previously examined recordings are now development, not fresh validation. 144 prespecified settings; gate exact gain with same count, >=4/7 clip improvements and worst regression <=5 windows. True heldout files not read by select. Same audio candidates, one occupied position per string; no attacks/score generation.",
+    "base": {
+      "windows": 1560,
+      "ref": 849,
+      "pred": 1037,
+      "tp": 533,
+      "pitch_only": 739,
+      "gap": 711,
+      "gap_positive": 256,
+      "complete": 514,
+      "precision": 0.5139826422372228,
+      "recall": 0.6277974087161367,
+      "f1": 0.5652173913043478
+    },
+    "base_per_clip": {
+      "acoustic_A": {
+        "windows": 196,
+        "ref": 88,
+        "pred": 127,
+        "tp": 65,
+        "pitch_only": 85,
+        "gap": 108,
+        "gap_positive": 38,
+        "complete": 64
+      },
+      "acoustic_E": {
+        "windows": 195,
+        "ref": 107,
+        "pred": 129,
+        "tp": 78,
+        "pitch_only": 107,
+        "gap": 88,
+        "gap_positive": 14,
+        "complete": 75
+      },
+      "acoustic_D": {
+        "windows": 240,
+        "ref": 141,
+        "pred": 164,
+        "tp": 90,
+        "pitch_only": 107,
+        "gap": 99,
+        "gap_positive": 57,
+        "complete": 90
+      },
+      "acoustic_G": {
+        "windows": 258,
+        "ref": 133,
+        "pred": 183,
+        "tp": 56,
+        "pitch_only": 117,
+        "gap": 125,
+        "gap_positive": 61,
+        "complete": 55
+      },
+      "acoustic_A2": {
+        "windows": 191,
+        "ref": 116,
+        "pred": 147,
+        "tp": 103,
+        "pitch_only": 116,
+        "gap": 75,
+        "gap_positive": 30,
+        "complete": 103
+      },
+      "electric_E": {
+        "windows": 228,
+        "ref": 123,
+        "pred": 142,
+        "tp": 58,
+        "pitch_only": 77,
+        "gap": 105,
+        "gap_positive": 52,
+        "complete": 52
+      },
+      "electric_G": {
+        "windows": 252,
+        "ref": 141,
+        "pred": 145,
+        "tp": 83,
+        "pitch_only": 130,
+        "gap": 111,
+        "gap_positive": 4,
+        "complete": 75
+      }
+    },
+    "arms": 144,
+    "passing": 78,
+    "selected": {
+      "feature": [
+        48,
+        "local_shift",
+        "snr"
+      ],
+      "weight": 2.0,
+      "old_weight": 0.0,
+      "dev": {
+        "windows": 1560,
+        "ref": 849,
+        "pred": 1037,
+        "tp": 668,
+        "pitch_only": 739,
+        "gap": 711,
+        "gap_positive": 256,
+        "complete": 641,
+        "precision": 0.6441658630665381,
+        "recall": 0.7868080094228505,
+        "f1": 0.7083775185577943
+      },
+      "delta": {
+        "acoustic_A": 3,
+        "acoustic_E": 27,
+        "acoustic_D": 9,
+        "acoustic_G": 52,
+        "acoustic_A2": 2,
+        "electric_E": -1,
+        "electric_G": 43
+      },
+      "positive": 6,
+      "worst": -1
+    },
+    "exploratory": {
+      "feature": [
+        48,
+        "local_shift",
+        "snr"
+      ],
+      "weight": 2.0,
+      "old_weight": 0.0,
+      "dev": {
+        "windows": 1560,
+        "ref": 849,
+        "pred": 1037,
+        "tp": 668,
+        "pitch_only": 739,
+        "gap": 711,
+        "gap_positive": 256,
+        "complete": 641,
+        "precision": 0.6441658630665381,
+        "recall": 0.7868080094228505,
+        "f1": 0.7083775185577943
+      },
+      "delta": {
+        "acoustic_A": 3,
+        "acoustic_E": 27,
+        "acoustic_D": 9,
+        "acoustic_G": 52,
+        "acoustic_A2": 2,
+        "electric_E": -1,
+        "electric_G": 43
+      },
+      "positive": 6,
+      "worst": -1
+    },
+    "top10": [
+      {
+        "feature": [
+          48,
+          "local_shift",
+          "snr"
+        ],
+        "weight": 2.0,
+        "old_weight": 0.0,
+        "dev": {
+          "windows": 1560,
+          "ref": 849,
+          "pred": 1037,
+          "tp": 668,
+          "pitch_only": 739,
+          "gap": 711,
+          "gap_positive": 256,
+          "complete": 641,
+          "precision": 0.6441658630665381,
+          "recall": 0.7868080094228505,
+          "f1": 0.7083775185577943
+        },
+        "delta": {
+          "acoustic_A": 3,
+          "acoustic_E": 27,
+          "acoustic_D": 9,
+          "acoustic_G": 52,
+          "acoustic_A2": 2,
+          "electric_E": -1,
+          "electric_G": 43
+        },
+        "positive": 6,
+        "worst": -1
+      },
+      {
+        "feature": [
+          48,
+          "signed_local",
+          "snr"
+        ],
+        "weight": 2.0,
+        "old_weight": 0.0,
+        "dev": {
+          "windows": 1560,
+          "ref": 849,
+          "pred": 1037,
+          "tp": 663,
+          "pitch_only": 739,
+          "gap": 711,
+          "gap_positive": 256,
+          "complete": 631,
+          "precision": 0.639344262295082,
+          "recall": 0.7809187279151943,
+          "f1": 0.7030752916224814
+        },
+        "delta": {
+          "acoustic_A": 9,
+          "acoustic_E": 22,
+          "acoustic_D": 9,
+          "acoustic_G": 43,
+          "acoustic_A2": 2,
+          "electric_E": 0,
+          "electric_G": 45
+        },
+        "positive": 6,
+        "worst": 0
+      },
+      {
+        "feature": [
+          48,
+          "relative_shift",
+          "joint"
+        ],
+        "weight": 2.0,
+        "old_weight": 0.0,
+        "dev": {
+          "windows": 1560,
+          "ref": 849,
+          "pred": 1037,
+          "tp": 660,
+          "pitch_only": 739,
+          "gap": 711,
+          "gap_positive": 256,
+          "complete": 630,
+          "precision": 0.6364513018322083,
+          "recall": 0.7773851590106007,
+          "f1": 0.6998939554612937
+        },
+        "delta": {
+          "acoustic_A": 7,
+          "acoustic_E": 19,
+          "acoustic_D": 10,
+          "acoustic_G": 55,
+          "acoustic_A2": -1,
+          "electric_E": -5,
+          "electric_G": 42
+        },
+        "positive": 5,
+        "worst": -5
+      },
+      {
+        "feature": [
+          24,
+          "signed_local",
+          "snr"
+        ],
+        "weight": 2.0,
+        "old_weight": 0.0,
+        "dev": {
+          "windows": 1560,
+          "ref": 849,
+          "pred": 1037,
+          "tp": 657,
+          "pitch_only": 739,
+          "gap": 711,
+          "gap_positive": 256,
+          "complete": 625,
+          "precision": 0.6335583413693346,
+          "recall": 0.773851590106007,
+          "f1": 0.6967126193001061
+        },
+        "delta": {
+          "acoustic_A": 8,
+          "acoustic_E": 21,
+          "acoustic_D": 10,
+          "acoustic_G": 37,
+          "acoustic_A2": 2,
+          "electric_E": 0,
+          "electric_G": 46
+        },
+        "positive": 6,
+        "worst": 0
+      },
+      {
+        "feature": [
+          48,
+          "relative_shift",
+          "snr"
+        ],
+        "weight": 2.0,
+        "old_weight": 0.0,
+        "dev": {
+          "windows": 1560,
+          "ref": 849,
+          "pred": 1037,
+          "tp": 657,
+          "pitch_only": 739,
+          "gap": 711,
+          "gap_positive": 256,
+          "complete": 632,
+          "precision": 0.6335583413693346,
+          "recall": 0.773851590106007,
+          "f1": 0.6967126193001061
+        },
+        "delta": {
+          "acoustic_A": 3,
+          "acoustic_E": 17,
+          "acoustic_D": 10,
+          "acoustic_G": 55,
+          "acoustic_A2": -4,
+          "electric_E": -2,
+          "electric_G": 45
+        },
+        "positive": 5,
+        "worst": -4
+      },
+      {
+        "feature": [
+          48,
+          "local_shift",
+          "joint"
+        ],
+        "weight": 2.0,
+        "old_weight": 0.0,
+        "dev": {
+          "windows": 1560,
+          "ref": 849,
+          "pred": 1037,
+          "tp": 657,
+          "pitch_only": 739,
+          "gap": 711,
+          "gap_positive": 256,
+          "complete": 629,
+          "precision": 0.6335583413693346,
+          "recall": 0.773851590106007,
+          "f1": 0.6967126193001061
+        },
+        "delta": {
+          "acoustic_A": 5,
+          "acoustic_E": 29,
+          "acoustic_D": 9,
+          "acoustic_G": 43,
+          "acoustic_A2": 2,
+          "electric_E": -5,
+          "electric_G": 41
+        },
+        "positive": 6,
+        "worst": -5
+      },
+      {
+        "feature": [
+          24,
+          "center_shift",
+          "snr"
+        ],
+        "weight": 2.0,
+        "old_weight": 0.0,
+        "dev": {
+          "windows": 1560,
+          "ref": 849,
+          "pred": 1037,
+          "tp": 656,
+          "pitch_only": 739,
+          "gap": 711,
+          "gap_positive": 256,
+          "complete": 628,
+          "precision": 0.6325940212150434,
+          "recall": 0.7726737338044759,
+          "f1": 0.6956521739130435
+        },
+        "delta": {
+          "acoustic_A": 4,
+          "acoustic_E": 19,
+          "acoustic_D": 11,
+          "acoustic_G": 53,
+          "acoustic_A2": -2,
+          "electric_E": -2,
+          "electric_G": 40
+        },
+        "positive": 5,
+        "worst": -2
+      },
+      {
+        "feature": [
+          24,
+          "relative_shift",
+          "snr"
+        ],
+        "weight": 2.0,
+        "old_weight": 0.0,
+        "dev": {
+          "windows": 1560,
+          "ref": 849,
+          "pred": 1037,
+          "tp": 656,
+          "pitch_only": 739,
+          "gap": 711,
+          "gap_positive": 256,
+          "complete": 631,
+          "precision": 0.6325940212150434,
+          "recall": 0.7726737338044759,
+          "f1": 0.6956521739130435
+        },
+        "delta": {
+          "acoustic_A": 3,
+          "acoustic_E": 17,
+          "acoustic_D": 10,
+          "acoustic_G": 53,
+          "acoustic_A2": -1,
+          "electric_E": -2,
+          "electric_G": 43
+        },
+        "positive": 5,
+        "worst": -2
+      },
+      {
+        "feature": [
+          48,
+          "center_shift",
+          "snr"
+        ],
+        "weight": 2.0,
+        "old_weight": 0.0,
+        "dev": {
+          "windows": 1560,
+          "ref": 849,
+          "pred": 1037,
+          "tp": 656,
+          "pitch_only": 739,
+          "gap": 711,
+          "gap_positive": 256,
+          "complete": 629,
+          "precision": 0.6325940212150434,
+          "recall": 0.7726737338044759,
+          "f1": 0.6956521739130435
+        },
+        "delta": {
+          "acoustic_A": 3,
+          "acoustic_E": 18,
+          "acoustic_D": 11,
+          "acoustic_G": 56,
+          "acoustic_A2": -8,
+          "electric_E": -2,
+          "electric_G": 45
+        },
+        "positive": 5,
+        "worst": -8
+      },
+      {
+        "feature": [
+          24,
+          "local_shift",
+          "snr"
+        ],
+        "weight": 2.0,
+        "old_weight": 0.0,
+        "dev": {
+          "windows": 1560,
+          "ref": 849,
+          "pred": 1037,
+          "tp": 655,
+          "pitch_only": 739,
+          "gap": 711,
+          "gap_positive": 256,
+          "complete": 628,
+          "precision": 0.6316297010607522,
+          "recall": 0.7714958775029447,
+          "f1": 0.694591728525981
+        },
+        "delta": {
+          "acoustic_A": 1,
+          "acoustic_E": 26,
+          "acoustic_D": 7,
+          "acoustic_G": 43,
+          "acoustic_A2": 3,
+          "electric_E": -1,
+          "electric_G": 43
+        },
+        "positive": 6,
+        "worst": -1
+      }
+    ]
+  },
+  "excluded": {
+    "electric_A": "reference/audio alignment QC failed"
+  },
+  "clips": {
+    "acoustic_G2": {
+      "audio": {
+        "windows": 242,
+        "ref": 120,
+        "pred": 181,
+        "tp": 78,
+        "pitch_only": 120,
+        "gap": 122,
+        "gap_positive": 59,
+        "complete": 78
+      },
+      "old_visual": {
+        "windows": 242,
+        "ref": 120,
+        "pred": 181,
+        "tp": 113,
+        "pitch_only": 120,
+        "gap": 122,
+        "gap_positive": 59,
+        "complete": 111
+      },
+      "alias": {
+        "windows": 242,
+        "ref": 120,
+        "pred": 181,
+        "tp": 112,
+        "pitch_only": 120,
+        "gap": 122,
+        "gap_positive": 59,
+        "complete": 110
+      },
+      "wrong_frequency": {
+        "windows": 242,
+        "ref": 120,
+        "pred": 181,
+        "tp": 92,
+        "pitch_only": 120,
+        "gap": 122,
+        "gap_positive": 59,
+        "complete": 92
+      },
+      "shuffled_string": {
+        "windows": 242,
+        "ref": 120,
+        "pred": 181,
+        "tp": 55,
+        "pitch_only": 120,
+        "gap": 122,
+        "gap_positive": 59,
+        "complete": 55
+      },
+      "unconditioned": {
+        "windows": 242,
+        "ref": 120,
+        "pred": 181,
+        "tp": 101,
+        "pitch_only": 120,
+        "gap": 122,
+        "gap_positive": 59,
+        "complete": 99
+      }
+    },
+    "acoustic_D2": {
+      "audio": {
+        "windows": 227,
+        "ref": 112,
+        "pred": 167,
+        "tp": 57,
+        "pitch_only": 108,
+        "gap": 115,
+        "gap_positive": 59,
+        "complete": 57
+      },
+      "old_visual": {
+        "windows": 227,
+        "ref": 112,
+        "pred": 167,
+        "tp": 64,
+        "pitch_only": 108,
+        "gap": 115,
+        "gap_positive": 59,
+        "complete": 64
+      },
+      "alias": {
+        "windows": 227,
+        "ref": 112,
+        "pred": 167,
+        "tp": 93,
+        "pitch_only": 108,
+        "gap": 115,
+        "gap_positive": 59,
+        "complete": 93
+      },
+      "wrong_frequency": {
+        "windows": 227,
+        "ref": 112,
+        "pred": 167,
+        "tp": 73,
+        "pitch_only": 108,
+        "gap": 115,
+        "gap_positive": 59,
+        "complete": 73
+      },
+      "shuffled_string": {
+        "windows": 227,
+        "ref": 112,
+        "pred": 167,
+        "tp": 43,
+        "pitch_only": 108,
+        "gap": 115,
+        "gap_positive": 59,
+        "complete": 43
+      },
+      "unconditioned": {
+        "windows": 227,
+        "ref": 112,
+        "pred": 167,
+        "tp": 83,
+        "pitch_only": 108,
+        "gap": 115,
+        "gap_positive": 59,
+        "complete": 83
+      }
+    },
+    "electric_G2": {
+      "audio": {
+        "windows": 237,
+        "ref": 136,
+        "pred": 139,
+        "tp": 35,
+        "pitch_only": 135,
+        "gap": 101,
+        "gap_positive": 1,
+        "complete": 32
+      },
+      "old_visual": {
+        "windows": 237,
+        "ref": 136,
+        "pred": 139,
+        "tp": 95,
+        "pitch_only": 135,
+        "gap": 101,
+        "gap_positive": 1,
+        "complete": 92
+      },
+      "alias": {
+        "windows": 237,
+        "ref": 136,
+        "pred": 139,
+        "tp": 117,
+        "pitch_only": 135,
+        "gap": 101,
+        "gap_positive": 1,
+        "complete": 114
+      },
+      "wrong_frequency": {
+        "windows": 237,
+        "ref": 136,
+        "pred": 139,
+        "tp": 92,
+        "pitch_only": 135,
+        "gap": 101,
+        "gap_positive": 1,
+        "complete": 89
+      },
+      "shuffled_string": {
+        "windows": 237,
+        "ref": 136,
+        "pred": 139,
+        "tp": 2,
+        "pitch_only": 135,
+        "gap": 101,
+        "gap_positive": 1,
+        "complete": 1
+      },
+      "unconditioned": {
+        "windows": 237,
+        "ref": 136,
+        "pred": 139,
+        "tp": 114,
+        "pitch_only": 135,
+        "gap": 101,
+        "gap_positive": 1,
+        "complete": 111
+      }
+    }
+  },
+  "metrics": {
+    "audio": {
+      "windows": 706,
+      "ref": 368,
+      "pred": 487,
+      "tp": 170,
+      "pitch_only": 363,
+      "gap": 338,
+      "gap_positive": 119,
+      "complete": 167,
+      "precision": 0.3490759753593429,
+      "recall": 0.46195652173913043,
+      "f1": 0.39766081871345027
+    },
+    "old_visual": {
+      "windows": 706,
+      "ref": 368,
+      "pred": 487,
+      "tp": 272,
+      "pitch_only": 363,
+      "gap": 338,
+      "gap_positive": 119,
+      "complete": 267,
+      "precision": 0.5585215605749486,
+      "recall": 0.7391304347826086,
+      "f1": 0.6362573099415205
+    },
+    "alias": {
+      "windows": 706,
+      "ref": 368,
+      "pred": 487,
+      "tp": 322,
+      "pitch_only": 363,
+      "gap": 338,
+      "gap_positive": 119,
+      "complete": 317,
+      "precision": 0.6611909650924025,
+      "recall": 0.875,
+      "f1": 0.7532163742690059
+    },
+    "wrong_frequency": {
+      "windows": 706,
+      "ref": 368,
+      "pred": 487,
+      "tp": 257,
+      "pitch_only": 363,
+      "gap": 338,
+      "gap_positive": 119,
+      "complete": 254,
+      "precision": 0.5277207392197125,
+      "recall": 0.6983695652173914,
+      "f1": 0.6011695906432749
+    },
+    "shuffled_string": {
+      "windows": 706,
+      "ref": 368,
+      "pred": 487,
+      "tp": 100,
+      "pitch_only": 363,
+      "gap": 338,
+      "gap_positive": 119,
+      "complete": 99,
+      "precision": 0.2053388090349076,
+      "recall": 0.2717391304347826,
+      "f1": 0.23391812865497075
+    },
+    "unconditioned": {
+      "windows": 706,
+      "ref": 368,
+      "pred": 487,
+      "tp": 298,
+      "pitch_only": 363,
+      "gap": 338,
+      "gap_positive": 119,
+      "complete": 293,
+      "precision": 0.6119096509240246,
+      "recall": 0.8097826086956522,
+      "f1": 0.6970760233918128
+    }
+  },
+  "frequency_specific_diagnostic": {
+    "eligible": 363,
+    "correct_visual_rank": 310,
+    "wrong_pitch_visual_rank": 272,
+    "true_frequency_score_higher": 261,
+    "tie": 83
+  },
+  "interval_level_diagnostic": {
+    "intervals": 39,
+    "baseline_any": 35,
+    "alias_any": 39,
+    "baseline_majority": 31,
+    "alias_majority": 36,
+    "baseline_all": 16,
+    "alias_all": 24,
+    "improved": 19,
+    "regressed": 1,
+    "unchanged": 19
+  }
+}

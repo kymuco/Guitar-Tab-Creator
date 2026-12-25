@@ -1,0 +1,42 @@
+{
+  "test": [
+    "P2_chords_Set1_Maj7",
+    "P2_chords_Set4_maj",
+    "P2_scales_Eb",
+    "P2_scales_Gb"
+  ],
+  "files": [
+    {
+      "name": "P2_chords_Set1_Maj7.wav",
+      "sha256": "1554269040862f5c4753bde13bc6d1efc50239cea47d0d675a9e6e141a98169f"
+    },
+    {
+      "name": "P2_chords_Set1_Maj7.jams",
+      "sha256": "e87db347f400a7e5521fd404654bdd0fb22a1085e6d76adf335731dfdfce57cb"
+    },
+    {
+      "name": "P2_chords_Set4_maj.wav",
+      "sha256": "8ec82f974209575457bc4b8f88fe84257f2378cda7899c398b93bb27de3f3ea2"
+    },
+    {
+      "name": "P2_chords_Set4_maj.jams",
+      "sha256": "b09ce2947653f01fcd45be000f76b6ce97bdb1a925edacb5af8845a57bfc0a6f"
+    },
+    {
+      "name": "P2_scales_Eb.wav",
+      "sha256": "6eea4f32dd9d7a9e669239633d604657d188bf31d93a0b9935a4d4553e168407"
+    },
+    {
+      "name": "P2_scales_Eb.jams",
+      "sha256": "bf6c418fb0a380fbb555fc7da0a61db672e7d2a816f14ab3beaddf00fccb3f76"
+    },
+    {
+      "name": "P2_scales_Gb.wav",
+      "sha256": "02721f02eef2cb9e92b8473fc59cca19bc89ced82dd5429025cbc3541005a3fa"
+    },
+    {
+      "name": "P2_scales_Gb.jams",
+      "sha256": "872b841f8b3424b7735edeb6d61cb52200460df3cbd0ff0b605664ae43791fe5"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "test": [
+    "P1_chords_Set1_m7b5",
+    "P1_chords_Set2_7",
+    "P1_chords_Set3_dim",
+    "P1_chords_Set4_aug",
+    "P1_chords_Drop3_m7",
+    "P1_scales_F",
+    "P2_chords_Set1_m7b5",
+    "P2_chords_Set2_7",
+    "P2_chords_Set3_dim",
+    "P2_chords_Set4_aug",
+    "P2_chords_Drop3_m7",
+    "P2_scales_F"
+  ],
+  "revision": "4448053ced18e67a9f66bfab47ac2de3cc0b4521"
+}

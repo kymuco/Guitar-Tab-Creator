@@ -1,0 +1,2182 @@
+{
+  "dev_best_audio": [
+    41,
+    50,
+    -347,
+    [
+      "short",
+      0.0,
+      0.0,
+      1.1,
+      true
+    ]
+  ],
+  "dev_best_av": [
+    43,
+    50,
+    -347,
+    [
+      "short",
+      1.5,
+      1.0,
+      1.1,
+      true
+    ]
+  ],
+  "dev_best_overall": [
+    43,
+    50,
+    -347,
+    [
+      "short",
+      1.5,
+      1.0,
+      1.1,
+      true
+    ]
+  ],
+  "dev_grid": [
+    [
+      43,
+      50,
+      -347,
+      [
+        "short",
+        1.5,
+        1.0,
+        1.1,
+        true
+      ]
+    ],
+    [
+      43,
+      50,
+      -347,
+      [
+        "short",
+        1.5,
+        1.0,
+        0.65,
+        true
+      ]
+    ],
+    [
+      43,
+      50,
+      -347,
+      [
+        "short",
+        1.0,
+        0.6,
+        1.1,
+        true
+      ]
+    ],
+    [
+      43,
+      50,
+      -347,
+      [
+        "short",
+        1.0,
+        0.6,
+        0.65,
+        true
+      ]
+    ],
+    [
+      43,
+      50,
+      -347,
+      [
+        "short",
+        1.0,
+        0.0,
+        1.1,
+        true
+      ]
+    ],
+    [
+      43,
+      50,
+      -347,
+      [
+        "short",
+        1.0,
+        0.0,
+        0.65,
+        true
+      ]
+    ],
+    [
+      43,
+      50,
+      -347,
+      [
+        "short",
+        0.5,
+        0.35,
+        1.1,
+        true
+      ]
+    ],
+    [
+      43,
+      50,
+      -347,
+      [
+        "short",
+        0.5,
+        0.35,
+        0.65,
+        true
+      ]
+    ],
+    [
+      43,
+      50,
+      -347,
+      [
+        "short",
+        0.0,
+        0.6,
+        1.1,
+        true
+      ]
+    ],
+    [
+      43,
+      50,
+      -347,
+      [
+        "short",
+        0.0,
+        0.6,
+        0.65,
+        true
+      ]
+    ],
+    [
+      42,
+      50,
+      -347,
+      [
+        "short",
+        1.5,
+        1.0,
+        1.1,
+        false
+      ]
+    ],
+    [
+      42,
+      50,
+      -347,
+      [
+        "short",
+        1.5,
+        1.0,
+        0.65,
+        false
+      ]
+    ],
+    [
+      42,
+      50,
+      -347,
+      [
+        "short",
+        1.0,
+        0.6,
+        1.1,
+        false
+      ]
+    ],
+    [
+      42,
+      50,
+      -347,
+      [
+        "short",
+        1.0,
+        0.6,
+        0.65,
+        false
+      ]
+    ],
+    [
+      42,
+      50,
+      -347,
+      [
+        "short",
+        1.0,
+        0.0,
+        1.1,
+        false
+      ]
+    ],
+    [
+      42,
+      50,
+      -347,
+      [
+        "short",
+        1.0,
+        0.0,
+        0.65,
+        false
+      ]
+    ],
+    [
+      42,
+      50,
+      -347,
+      [
+        "short",
+        0.5,
+        0.35,
+        1.1,
+        false
+      ]
+    ],
+    [
+      42,
+      50,
+      -347,
+      [
+        "short",
+        0.5,
+        0.35,
+        0.65,
+        false
+      ]
+    ],
+    [
+      42,
+      50,
+      -347,
+      [
+        "short",
+        0.5,
+        0.0,
+        1.1,
+        true
+      ]
+    ],
+    [
+      42,
+      50,
+      -347,
+      [
+        "short",
+        0.5,
+        0.0,
+        1.1,
+        false
+      ]
+    ],
+    [
+      42,
+      50,
+      -347,
+      [
+        "short",
+        0.5,
+        0.0,
+        0.65,
+        true
+      ]
+    ],
+    [
+      42,
+      50,
+      -347,
+      [
+        "short",
+        0.5,
+        0.0,
+        0.65,
+        false
+      ]
+    ],
+    [
+      42,
+      50,
+      -347,
+      [
+        "short",
+        0.0,
+        0.6,
+        1.1,
+        false
+      ]
+    ],
+    [
+      42,
+      50,
+      -347,
+      [
+        "short",
+        0.0,
+        0.6,
+        0.65,
+        false
+      ]
+    ],
+    [
+      41,
+      50,
+      -347,
+      [
+        "short",
+        0.0,
+        0.0,
+        1.1,
+        true
+      ]
+    ],
+    [
+      40,
+      50,
+      -347,
+      [
+        "short",
+        0.0,
+        0.0,
+        1.1,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        1.5,
+        1.0,
+        1.1,
+        true
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        1.5,
+        1.0,
+        1.1,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        1.5,
+        1.0,
+        0.65,
+        true
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        1.5,
+        1.0,
+        0.65,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        1.0,
+        0.6,
+        1.1,
+        true
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        1.0,
+        0.6,
+        1.1,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        1.0,
+        0.6,
+        0.65,
+        true
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        1.0,
+        0.6,
+        0.65,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        1.0,
+        0.0,
+        1.1,
+        true
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        1.0,
+        0.0,
+        1.1,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        1.0,
+        0.0,
+        0.65,
+        true
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        1.0,
+        0.0,
+        0.65,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        0.5,
+        0.35,
+        1.1,
+        true
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        0.5,
+        0.35,
+        1.1,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        0.5,
+        0.35,
+        0.65,
+        true
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        0.5,
+        0.35,
+        0.65,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        0.5,
+        0.0,
+        1.1,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        0.5,
+        0.0,
+        0.65,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        0.0,
+        0.6,
+        1.1,
+        true
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        0.0,
+        0.6,
+        1.1,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        0.0,
+        0.6,
+        0.65,
+        true
+      ]
+    ],
+    [
+      39,
+      46,
+      -293,
+      [
+        "default",
+        0.0,
+        0.6,
+        0.65,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        1.5,
+        1.0,
+        1.1,
+        true
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        1.5,
+        1.0,
+        1.1,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        1.5,
+        1.0,
+        0.65,
+        true
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        1.5,
+        1.0,
+        0.65,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        1.0,
+        0.6,
+        1.1,
+        true
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        1.0,
+        0.6,
+        1.1,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        1.0,
+        0.6,
+        0.65,
+        true
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        1.0,
+        0.6,
+        0.65,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        1.0,
+        0.0,
+        1.1,
+        true
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        1.0,
+        0.0,
+        1.1,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        1.0,
+        0.0,
+        0.65,
+        true
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        1.0,
+        0.0,
+        0.65,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        0.5,
+        0.35,
+        1.1,
+        true
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        0.5,
+        0.35,
+        1.1,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        0.5,
+        0.35,
+        0.65,
+        true
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        0.5,
+        0.35,
+        0.65,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        0.5,
+        0.0,
+        1.1,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        0.5,
+        0.0,
+        0.65,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        0.0,
+        0.6,
+        1.1,
+        true
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        0.0,
+        0.6,
+        1.1,
+        false
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        0.0,
+        0.6,
+        0.65,
+        true
+      ]
+    ],
+    [
+      39,
+      46,
+      -297,
+      [
+        "backfill",
+        0.0,
+        0.6,
+        0.65,
+        false
+      ]
+    ],
+    [
+      38,
+      46,
+      -293,
+      [
+        "default",
+        0.5,
+        0.0,
+        1.1,
+        true
+      ]
+    ],
+    [
+      38,
+      46,
+      -293,
+      [
+        "default",
+        0.5,
+        0.0,
+        0.65,
+        true
+      ]
+    ],
+    [
+      38,
+      46,
+      -297,
+      [
+        "backfill",
+        0.5,
+        0.0,
+        1.1,
+        true
+      ]
+    ],
+    [
+      38,
+      46,
+      -297,
+      [
+        "backfill",
+        0.5,
+        0.0,
+        0.65,
+        true
+      ]
+    ],
+    [
+      37,
+      46,
+      -293,
+      [
+        "default",
+        0.0,
+        0.0,
+        1.1,
+        true
+      ]
+    ],
+    [
+      37,
+      46,
+      -293,
+      [
+        "default",
+        0.0,
+        0.0,
+        1.1,
+        false
+      ]
+    ],
+    [
+      37,
+      46,
+      -297,
+      [
+        "backfill",
+        0.0,
+        0.0,
+        1.1,
+        true
+      ]
+    ],
+    [
+      37,
+      46,
+      -297,
+      [
+        "backfill",
+        0.0,
+        0.0,
+        1.1,
+        false
+      ]
+    ]
+  ],
+  "test": {
+    "BP+TC_audio_default": {
+      "arm": [
+        "default",
+        0.0,
+        0.0,
+        1.1,
+        true
+      ],
+      "total": {
+        "ref": 469,
+        "pred": 1142,
+        "pitch": 385,
+        "exact": 291,
+        "single_ref": 253,
+        "single_exact": 165,
+        "multi_ref": 216,
+        "multi_exact": 126,
+        "exact_frames": 206,
+        "frames": 344,
+        "pool": 3930
+      },
+      "groups": [
+        {
+          "ref": 22,
+          "pred": 60,
+          "pitch": 21,
+          "exact": 14,
+          "single_ref": 22,
+          "single_exact": 14,
+          "multi_ref": 0,
+          "multi_exact": 0,
+          "exact_frames": 14,
+          "frames": 22,
+          "pool": 215
+        },
+        {
+          "ref": 42,
+          "pred": 67,
+          "pitch": 35,
+          "exact": 24,
+          "single_ref": 42,
+          "single_exact": 24,
+          "multi_ref": 0,
+          "multi_exact": 0,
+          "exact_frames": 24,
+          "frames": 42,
+          "pool": 258
+        },
+        {
+          "ref": 39,
+          "pred": 63,
+          "pitch": 33,
+          "exact": 24,
+          "single_ref": 39,
+          "single_exact": 24,
+          "multi_ref": 0,
+          "multi_exact": 0,
+          "exact_frames": 24,
+          "frames": 39,
+          "pool": 249
+        },
+        {
+          "ref": 21,
+          "pred": 77,
+          "pitch": 18,
+          "exact": 17,
+          "single_ref": 8,
+          "single_exact": 6,
+          "multi_ref": 13,
+          "multi_exact": 11,
+          "exact_frames": 9,
+          "frames": 12,
+          "pool": 262
+        },
+        {
+          "ref": 28,
+          "pred": 70,
+          "pitch": 25,
+          "exact": 25,
+          "single_ref": 10,
+          "single_exact": 10,
+          "multi_ref": 18,
+          "multi_exact": 15,
+          "exact_frames": 15,
+          "frames": 17,
+          "pool": 238
+        },
+        {
+          "ref": 26,
+          "pred": 57,
+          "pitch": 24,
+          "exact": 24,
+          "single_ref": 11,
+          "single_exact": 10,
+          "multi_ref": 15,
+          "multi_exact": 14,
+          "exact_frames": 16,
+          "frames": 18,
+          "pool": 197
+        },
+        {
+          "ref": 14,
+          "pred": 72,
+          "pitch": 12,
+          "exact": 10,
+          "single_ref": 4,
+          "single_exact": 4,
+          "multi_ref": 10,
+          "multi_exact": 6,
+          "exact_frames": 6,
+          "frames": 9,
+          "pool": 227
+        },
+        {
+          "ref": 22,
+          "pred": 70,
+          "pitch": 19,
+          "exact": 18,
+          "single_ref": 16,
+          "single_exact": 14,
+          "multi_ref": 6,
+          "multi_exact": 4,
+          "exact_frames": 15,
+          "frames": 19,
+          "pool": 231
+        },
+        {
+          "ref": 23,
+          "pred": 63,
+          "pitch": 22,
+          "exact": 16,
+          "single_ref": 15,
+          "single_exact": 11,
+          "multi_ref": 8,
+          "multi_exact": 5,
+          "exact_frames": 13,
+          "frames": 19,
+          "pool": 214
+        },
+        {
+          "ref": 35,
+          "pred": 74,
+          "pitch": 34,
+          "exact": 19,
+          "single_ref": 16,
+          "single_exact": 9,
+          "multi_ref": 19,
+          "multi_exact": 10,
+          "exact_frames": 13,
+          "frames": 25,
+          "pool": 236
+        },
+        {
+          "ref": 17,
+          "pred": 77,
+          "pitch": 11,
+          "exact": 5,
+          "single_ref": 15,
+          "single_exact": 4,
+          "multi_ref": 2,
+          "multi_exact": 1,
+          "exact_frames": 4,
+          "frames": 16,
+          "pool": 244
+        },
+        {
+          "ref": 41,
+          "pred": 94,
+          "pitch": 34,
+          "exact": 27,
+          "single_ref": 9,
+          "single_exact": 7,
+          "multi_ref": 32,
+          "multi_exact": 20,
+          "exact_frames": 14,
+          "frames": 21,
+          "pool": 308
+        },
+        {
+          "ref": 43,
+          "pred": 97,
+          "pitch": 35,
+          "exact": 27,
+          "single_ref": 11,
+          "single_exact": 8,
+          "multi_ref": 32,
+          "multi_exact": 19,
+          "exact_frames": 15,
+          "frames": 26,
+          "pool": 341
+        },
+        {
+          "ref": 64,
+          "pred": 104,
+          "pitch": 32,
+          "exact": 22,
+          "single_ref": 7,
+          "single_exact": 3,
+          "multi_ref": 57,
+          "multi_exact": 19,
+          "exact_frames": 7,
+          "frames": 29,
+          "pool": 341
+        },
+        {
+          "ref": 9,
+          "pred": 46,
+          "pitch": 8,
+          "exact": 4,
+          "single_ref": 9,
+          "single_exact": 4,
+          "multi_ref": 0,
+          "multi_exact": 0,
+          "exact_frames": 4,
+          "frames": 9,
+          "pool": 163
+        },
+        {
+          "ref": 23,
+          "pred": 51,
+          "pitch": 22,
+          "exact": 15,
+          "single_ref": 19,
+          "single_exact": 13,
+          "multi_ref": 4,
+          "multi_exact": 2,
+          "exact_frames": 13,
+          "frames": 21,
+          "pool": 206
+        }
+      ]
+    },
+    "audio_dev_best": {
+      "arm": [
+        "short",
+        0.0,
+        0.0,
+        1.1,
+        true
+      ],
+      "total": {
+        "ref": 469,
+        "pred": 1412,
+        "pitch": 397,
+        "exact": 286,
+        "single_ref": 253,
+        "single_exact": 160,
+        "multi_ref": 216,
+        "multi_exact": 126,
+        "exact_frames": 202,
+        "frames": 344,
+        "pool": 4806
+      },
+      "groups": [
+        {
+          "ref": 22,
+          "pred": 65,
+          "pitch": 21,
+          "exact": 14,
+          "single_ref": 22,
+          "single_exact": 14,
+          "multi_ref": 0,
+          "multi_exact": 0,
+          "exact_frames": 14,
+          "frames": 22,
+          "pool": 231
+        },
+        {
+          "ref": 42,
+          "pred": 79,
+          "pitch": 36,
+          "exact": 21,
+          "single_ref": 42,
+          "single_exact": 21,
+          "multi_ref": 0,
+          "multi_exact": 0,
+          "exact_frames": 21,
+          "frames": 42,
+          "pool": 291
+        },
+        {
+          "ref": 39,
+          "pred": 76,
+          "pitch": 33,
+          "exact": 23,
+          "single_ref": 39,
+          "single_exact": 23,
+          "multi_ref": 0,
+          "multi_exact": 0,
+          "exact_frames": 23,
+          "frames": 39,
+          "pool": 288
+        },
+        {
+          "ref": 21,
+          "pred": 108,
+          "pitch": 19,
+          "exact": 17,
+          "single_ref": 8,
+          "single_exact": 6,
+          "multi_ref": 13,
+          "multi_exact": 11,
+          "exact_frames": 9,
+          "frames": 12,
+          "pool": 373
+        },
+        {
+          "ref": 28,
+          "pred": 81,
+          "pitch": 25,
+          "exact": 25,
+          "single_ref": 10,
+          "single_exact": 10,
+          "multi_ref": 18,
+          "multi_exact": 15,
+          "exact_frames": 15,
+          "frames": 17,
+          "pool": 277
+        },
+        {
+          "ref": 26,
+          "pred": 81,
+          "pitch": 24,
+          "exact": 24,
+          "single_ref": 11,
+          "single_exact": 10,
+          "multi_ref": 15,
+          "multi_exact": 14,
+          "exact_frames": 16,
+          "frames": 18,
+          "pool": 276
+        },
+        {
+          "ref": 14,
+          "pred": 90,
+          "pitch": 12,
+          "exact": 10,
+          "single_ref": 4,
+          "single_exact": 4,
+          "multi_ref": 10,
+          "multi_exact": 6,
+          "exact_frames": 6,
+          "frames": 9,
+          "pool": 278
+        },
+        {
+          "ref": 22,
+          "pred": 86,
+          "pitch": 19,
+          "exact": 18,
+          "single_ref": 16,
+          "single_exact": 14,
+          "multi_ref": 6,
+          "multi_exact": 4,
+          "exact_frames": 15,
+          "frames": 19,
+          "pool": 282
+        },
+        {
+          "ref": 23,
+          "pred": 86,
+          "pitch": 22,
+          "exact": 16,
+          "single_ref": 15,
+          "single_exact": 11,
+          "multi_ref": 8,
+          "multi_exact": 5,
+          "exact_frames": 13,
+          "frames": 19,
+          "pool": 296
+        },
+        {
+          "ref": 35,
+          "pred": 91,
+          "pitch": 34,
+          "exact": 18,
+          "single_ref": 16,
+          "single_exact": 8,
+          "multi_ref": 19,
+          "multi_exact": 10,
+          "exact_frames": 12,
+          "frames": 25,
+          "pool": 288
+        },
+        {
+          "ref": 17,
+          "pred": 96,
+          "pitch": 12,
+          "exact": 5,
+          "single_ref": 15,
+          "single_exact": 4,
+          "multi_ref": 2,
+          "multi_exact": 1,
+          "exact_frames": 4,
+          "frames": 16,
+          "pool": 298
+        },
+        {
+          "ref": 41,
+          "pred": 109,
+          "pitch": 34,
+          "exact": 26,
+          "single_ref": 9,
+          "single_exact": 7,
+          "multi_ref": 32,
+          "multi_exact": 19,
+          "exact_frames": 13,
+          "frames": 21,
+          "pool": 358
+        },
+        {
+          "ref": 43,
+          "pred": 115,
+          "pitch": 36,
+          "exact": 28,
+          "single_ref": 11,
+          "single_exact": 8,
+          "multi_ref": 32,
+          "multi_exact": 20,
+          "exact_frames": 16,
+          "frames": 26,
+          "pool": 400
+        },
+        {
+          "ref": 64,
+          "pred": 138,
+          "pitch": 39,
+          "exact": 22,
+          "single_ref": 7,
+          "single_exact": 3,
+          "multi_ref": 57,
+          "multi_exact": 19,
+          "exact_frames": 8,
+          "frames": 29,
+          "pool": 459
+        },
+        {
+          "ref": 9,
+          "pred": 57,
+          "pitch": 9,
+          "exact": 4,
+          "single_ref": 9,
+          "single_exact": 4,
+          "multi_ref": 0,
+          "multi_exact": 0,
+          "exact_frames": 4,
+          "frames": 9,
+          "pool": 194
+        },
+        {
+          "ref": 23,
+          "pred": 54,
+          "pitch": 22,
+          "exact": 15,
+          "single_ref": 19,
+          "single_exact": 13,
+          "multi_ref": 4,
+          "multi_exact": 2,
+          "exact_frames": 13,
+          "frames": 21,
+          "pool": 217
+        }
+      ]
+    },
+    "AV_dev_best": {
+      "arm": [
+        "short",
+        1.5,
+        1.0,
+        1.1,
+        true
+      ],
+      "total": {
+        "ref": 469,
+        "pred": 1412,
+        "pitch": 397,
+        "exact": 358,
+        "single_ref": 253,
+        "single_exact": 197,
+        "multi_ref": 216,
+        "multi_exact": 161,
+        "exact_frames": 252,
+        "frames": 344,
+        "pool": 4806
+      },
+      "groups": [
+        {
+          "ref": 22,
+          "pred": 65,
+          "pitch": 21,
+          "exact": 20,
+          "single_ref": 22,
+          "single_exact": 20,
+          "multi_ref": 0,
+          "multi_exact": 0,
+          "exact_frames": 20,
+          "frames": 22,
+          "pool": 231
+        },
+        {
+          "ref": 42,
+          "pred": 79,
+          "pitch": 36,
+          "exact": 23,
+          "single_ref": 42,
+          "single_exact": 23,
+          "multi_ref": 0,
+          "multi_exact": 0,
+          "exact_frames": 23,
+          "frames": 42,
+          "pool": 291
+        },
+        {
+          "ref": 39,
+          "pred": 76,
+          "pitch": 33,
+          "exact": 25,
+          "single_ref": 39,
+          "single_exact": 25,
+          "multi_ref": 0,
+          "multi_exact": 0,
+          "exact_frames": 25,
+          "frames": 39,
+          "pool": 288
+        },
+        {
+          "ref": 21,
+          "pred": 108,
+          "pitch": 19,
+          "exact": 19,
+          "single_ref": 8,
+          "single_exact": 7,
+          "multi_ref": 13,
+          "multi_exact": 12,
+          "exact_frames": 10,
+          "frames": 12,
+          "pool": 373
+        },
+        {
+          "ref": 28,
+          "pred": 81,
+          "pitch": 25,
+          "exact": 25,
+          "single_ref": 10,
+          "single_exact": 10,
+          "multi_ref": 18,
+          "multi_exact": 15,
+          "exact_frames": 15,
+          "frames": 17,
+          "pool": 277
+        },
+        {
+          "ref": 26,
+          "pred": 81,
+          "pitch": 24,
+          "exact": 24,
+          "single_ref": 11,
+          "single_exact": 10,
+          "multi_ref": 15,
+          "multi_exact": 14,
+          "exact_frames": 16,
+          "frames": 18,
+          "pool": 276
+        },
+        {
+          "ref": 14,
+          "pred": 90,
+          "pitch": 12,
+          "exact": 10,
+          "single_ref": 4,
+          "single_exact": 4,
+          "multi_ref": 10,
+          "multi_exact": 6,
+          "exact_frames": 6,
+          "frames": 9,
+          "pool": 278
+        },
+        {
+          "ref": 22,
+          "pred": 86,
+          "pitch": 19,
+          "exact": 19,
+          "single_ref": 16,
+          "single_exact": 15,
+          "multi_ref": 6,
+          "multi_exact": 4,
+          "exact_frames": 16,
+          "frames": 19,
+          "pool": 282
+        },
+        {
+          "ref": 23,
+          "pred": 86,
+          "pitch": 22,
+          "exact": 20,
+          "single_ref": 15,
+          "single_exact": 12,
+          "multi_ref": 8,
+          "multi_exact": 8,
+          "exact_frames": 16,
+          "frames": 19,
+          "pool": 296
+        },
+        {
+          "ref": 35,
+          "pred": 91,
+          "pitch": 34,
+          "exact": 32,
+          "single_ref": 16,
+          "single_exact": 15,
+          "multi_ref": 19,
+          "multi_exact": 17,
+          "exact_frames": 22,
+          "frames": 25,
+          "pool": 288
+        },
+        {
+          "ref": 17,
+          "pred": 96,
+          "pitch": 12,
+          "exact": 11,
+          "single_ref": 15,
+          "single_exact": 10,
+          "multi_ref": 2,
+          "multi_exact": 1,
+          "exact_frames": 10,
+          "frames": 16,
+          "pool": 298
+        },
+        {
+          "ref": 41,
+          "pred": 109,
+          "pitch": 34,
+          "exact": 33,
+          "single_ref": 9,
+          "single_exact": 9,
+          "multi_ref": 32,
+          "multi_exact": 24,
+          "exact_frames": 17,
+          "frames": 21,
+          "pool": 358
+        },
+        {
+          "ref": 43,
+          "pred": 115,
+          "pitch": 36,
+          "exact": 32,
+          "single_ref": 11,
+          "single_exact": 10,
+          "multi_ref": 32,
+          "multi_exact": 22,
+          "exact_frames": 19,
+          "frames": 26,
+          "pool": 400
+        },
+        {
+          "ref": 64,
+          "pred": 138,
+          "pitch": 39,
+          "exact": 39,
+          "single_ref": 7,
+          "single_exact": 4,
+          "multi_ref": 57,
+          "multi_exact": 35,
+          "exact_frames": 13,
+          "frames": 29,
+          "pool": 459
+        },
+        {
+          "ref": 9,
+          "pred": 57,
+          "pitch": 9,
+          "exact": 8,
+          "single_ref": 9,
+          "single_exact": 8,
+          "multi_ref": 0,
+          "multi_exact": 0,
+          "exact_frames": 8,
+          "frames": 9,
+          "pool": 194
+        },
+        {
+          "ref": 23,
+          "pred": 54,
+          "pitch": 22,
+          "exact": 18,
+          "single_ref": 19,
+          "single_exact": 15,
+          "multi_ref": 4,
+          "multi_exact": 3,
+          "exact_frames": 16,
+          "frames": 21,
+          "pool": 217
+        }
+      ]
+    },
+    "selected": {
+      "arm": [
+        "short",
+        1.5,
+        1.0,
+        1.1,
+        true
+      ],
+      "total": {
+        "ref": 469,
+        "pred": 1412,
+        "pitch": 397,
+        "exact": 358,
+        "single_ref": 253,
+        "single_exact": 197,
+        "multi_ref": 216,
+        "multi_exact": 161,
+        "exact_frames": 252,
+        "frames": 344,
+        "pool": 4806
+      },
+      "groups": [
+        {
+          "ref": 22,
+          "pred": 65,
+          "pitch": 21,
+          "exact": 20,
+          "single_ref": 22,
+          "single_exact": 20,
+          "multi_ref": 0,
+          "multi_exact": 0,
+          "exact_frames": 20,
+          "frames": 22,
+          "pool": 231
+        },
+        {
+          "ref": 42,
+          "pred": 79,
+          "pitch": 36,
+          "exact": 23,
+          "single_ref": 42,
+          "single_exact": 23,
+          "multi_ref": 0,
+          "multi_exact": 0,
+          "exact_frames": 23,
+          "frames": 42,
+          "pool": 291
+        },
+        {
+          "ref": 39,
+          "pred": 76,
+          "pitch": 33,
+          "exact": 25,
+          "single_ref": 39,
+          "single_exact": 25,
+          "multi_ref": 0,
+          "multi_exact": 0,
+          "exact_frames": 25,
+          "frames": 39,
+          "pool": 288
+        },
+        {
+          "ref": 21,
+          "pred": 108,
+          "pitch": 19,
+          "exact": 19,
+          "single_ref": 8,
+          "single_exact": 7,
+          "multi_ref": 13,
+          "multi_exact": 12,
+          "exact_frames": 10,
+          "frames": 12,
+          "pool": 373
+        },
+        {
+          "ref": 28,
+          "pred": 81,
+          "pitch": 25,
+          "exact": 25,
+          "single_ref": 10,
+          "single_exact": 10,
+          "multi_ref": 18,
+          "multi_exact": 15,
+          "exact_frames": 15,
+          "frames": 17,
+          "pool": 277
+        },
+        {
+          "ref": 26,
+          "pred": 81,
+          "pitch": 24,
+          "exact": 24,
+          "single_ref": 11,
+          "single_exact": 10,
+          "multi_ref": 15,
+          "multi_exact": 14,
+          "exact_frames": 16,
+          "frames": 18,
+          "pool": 276
+        },
+        {
+          "ref": 14,
+          "pred": 90,
+          "pitch": 12,
+          "exact": 10,
+          "single_ref": 4,
+          "single_exact": 4,
+          "multi_ref": 10,
+          "multi_exact": 6,
+          "exact_frames": 6,
+          "frames": 9,
+          "pool": 278
+        },
+        {
+          "ref": 22,
+          "pred": 86,
+          "pitch": 19,
+          "exact": 19,
+          "single_ref": 16,
+          "single_exact": 15,
+          "multi_ref": 6,
+          "multi_exact": 4,
+          "exact_frames": 16,
+          "frames": 19,
+          "pool": 282
+        },
+        {
+          "ref": 23,
+          "pred": 86,
+          "pitch": 22,
+          "exact": 20,
+          "single_ref": 15,
+          "single_exact": 12,
+          "multi_ref": 8,
+          "multi_exact": 8,
+          "exact_frames": 16,
+          "frames": 19,
+          "pool": 296
+        },
+        {
+          "ref": 35,
+          "pred": 91,
+          "pitch": 34,
+          "exact": 32,
+          "single_ref": 16,
+          "single_exact": 15,
+          "multi_ref": 19,
+          "multi_exact": 17,
+          "exact_frames": 22,
+          "frames": 25,
+          "pool": 288
+        },
+        {
+          "ref": 17,
+          "pred": 96,
+          "pitch": 12,
+          "exact": 11,
+          "single_ref": 15,
+          "single_exact": 10,
+          "multi_ref": 2,
+          "multi_exact": 1,
+          "exact_frames": 10,
+          "frames": 16,
+          "pool": 298
+        },
+        {
+          "ref": 41,
+          "pred": 109,
+          "pitch": 34,
+          "exact": 33,
+          "single_ref": 9,
+          "single_exact": 9,
+          "multi_ref": 32,
+          "multi_exact": 24,
+          "exact_frames": 17,
+          "frames": 21,
+          "pool": 358
+        },
+        {
+          "ref": 43,
+          "pred": 115,
+          "pitch": 36,
+          "exact": 32,
+          "single_ref": 11,
+          "single_exact": 10,
+          "multi_ref": 32,
+          "multi_exact": 22,
+          "exact_frames": 19,
+          "frames": 26,
+          "pool": 400
+        },
+        {
+          "ref": 64,
+          "pred": 138,
+          "pitch": 39,
+          "exact": 39,
+          "single_ref": 7,
+          "single_exact": 4,
+          "multi_ref": 57,
+          "multi_exact": 35,
+          "exact_frames": 13,
+          "frames": 29,
+          "pool": 459
+        },
+        {
+          "ref": 9,
+          "pred": 57,
+          "pitch": 9,
+          "exact": 8,
+          "single_ref": 9,
+          "single_exact": 8,
+          "multi_ref": 0,
+          "multi_exact": 0,
+          "exact_frames": 8,
+          "frames": 9,
+          "pool": 194
+        },
+        {
+          "ref": 23,
+          "pred": 54,
+          "pitch": 22,
+          "exact": 18,
+          "single_ref": 19,
+          "single_exact": 15,
+          "multi_ref": 4,
+          "multi_exact": 3,
+          "exact_frames": 16,
+          "frames": 21,
+          "pool": 217
+        }
+      ]
+    },
+    "same_source_no_video": {
+      "arm": [
+        "short",
+        0.0,
+        0.0,
+        1.1,
+        true
+      ],
+      "total": {
+        "ref": 469,
+        "pred": 1412,
+        "pitch": 397,
+        "exact": 286,
+        "single_ref": 253,
+        "single_exact": 160,
+        "multi_ref": 216,
+        "multi_exact": 126,
+        "exact_frames": 202,
+        "frames": 344,
+        "pool": 4806
+      },
+      "groups": [
+        {
+          "ref": 22,
+          "pred": 65,
+          "pitch": 21,
+          "exact": 14,
+          "single_ref": 22,
+          "single_exact": 14,
+          "multi_ref": 0,
+          "multi_exact": 0,
+          "exact_frames": 14,
+          "frames": 22,
+          "pool": 231
+        },
+        {
+          "ref": 42,
+          "pred": 79,
+          "pitch": 36,
+          "exact": 21,
+          "single_ref": 42,
+          "single_exact": 21,
+          "multi_ref": 0,
+          "multi_exact": 0,
+          "exact_frames": 21,
+          "frames": 42,
+          "pool": 291
+        },
+        {
+          "ref": 39,
+          "pred": 76,
+          "pitch": 33,
+          "exact": 23,
+          "single_ref": 39,
+          "single_exact": 23,
+          "multi_ref": 0,
+          "multi_exact": 0,
+          "exact_frames": 23,
+          "frames": 39,
+          "pool": 288
+        },
+        {
+          "ref": 21,
+          "pred": 108,
+          "pitch": 19,
+          "exact": 17,
+          "single_ref": 8,
+          "single_exact": 6,
+          "multi_ref": 13,
+          "multi_exact": 11,
+          "exact_frames": 9,
+          "frames": 12,
+          "pool": 373
+        },
+        {
+          "ref": 28,
+          "pred": 81,
+          "pitch": 25,
+          "exact": 25,
+          "single_ref": 10,
+          "single_exact": 10,
+          "multi_ref": 18,
+          "multi_exact": 15,
+          "exact_frames": 15,
+          "frames": 17,
+          "pool": 277
+        },
+        {
+          "ref": 26,
+          "pred": 81,
+          "pitch": 24,
+          "exact": 24,
+          "single_ref": 11,
+          "single_exact": 10,
+          "multi_ref": 15,
+          "multi_exact": 14,
+          "exact_frames": 16,
+          "frames": 18,
+          "pool": 276
+        },
+        {
+          "ref": 14,
+          "pred": 90,
+          "pitch": 12,
+          "exact": 10,
+          "single_ref": 4,
+          "single_exact": 4,
+          "multi_ref": 10,
+          "multi_exact": 6,
+          "exact_frames": 6,
+          "frames": 9,
+          "pool": 278
+        },
+        {
+          "ref": 22,
+          "pred": 86,
+          "pitch": 19,
+          "exact": 18,
+          "single_ref": 16,
+          "single_exact": 14,
+          "multi_ref": 6,
+          "multi_exact": 4,
+          "exact_frames": 15,
+          "frames": 19,
+          "pool": 282
+        },
+        {
+          "ref": 23,
+          "pred": 86,
+          "pitch": 22,
+          "exact": 16,
+          "single_ref": 15,
+          "single_exact": 11,
+          "multi_ref": 8,
+          "multi_exact": 5,
+          "exact_frames": 13,
+          "frames": 19,
+          "pool": 296
+        },
+        {
+          "ref": 35,
+          "pred": 91,
+          "pitch": 34,
+          "exact": 18,
+          "single_ref": 16,
+          "single_exact": 8,
+          "multi_ref": 19,
+          "multi_exact": 10,
+          "exact_frames": 12,
+          "frames": 25,
+          "pool": 288
+        },
+        {
+          "ref": 17,
+          "pred": 96,
+          "pitch": 12,
+          "exact": 5,
+          "single_ref": 15,
+          "single_exact": 4,
+          "multi_ref": 2,
+          "multi_exact": 1,
+          "exact_frames": 4,
+          "frames": 16,
+          "pool": 298
+        },
+        {
+          "ref": 41,
+          "pred": 109,
+          "pitch": 34,
+          "exact": 26,
+          "single_ref": 9,
+          "single_exact": 7,
+          "multi_ref": 32,
+          "multi_exact": 19,
+          "exact_frames": 13,
+          "frames": 21,
+          "pool": 358
+        },
+        {
+          "ref": 43,
+          "pred": 115,
+          "pitch": 36,
+          "exact": 28,
+          "single_ref": 11,
+          "single_exact": 8,
+          "multi_ref": 32,
+          "multi_exact": 20,
+          "exact_frames": 16,
+          "frames": 26,
+          "pool": 400
+        },
+        {
+          "ref": 64,
+          "pred": 138,
+          "pitch": 39,
+          "exact": 22,
+          "single_ref": 7,
+          "single_exact": 3,
+          "multi_ref": 57,
+          "multi_exact": 19,
+          "exact_frames": 8,
+          "frames": 29,
+          "pool": 459
+        },
+        {
+          "ref": 9,
+          "pred": 57,
+          "pitch": 9,
+          "exact": 4,
+          "single_ref": 9,
+          "single_exact": 4,
+          "multi_ref": 0,
+          "multi_exact": 0,
+          "exact_frames": 4,
+          "frames": 9,
+          "pool": 194
+        },
+        {
+          "ref": 23,
+          "pred": 54,
+          "pitch": 22,
+          "exact": 15,
+          "single_ref": 19,
+          "single_exact": 13,
+          "multi_ref": 4,
+          "multi_exact": 2,
+          "exact_frames": 13,
+          "frames": 21,
+          "pool": 217
+        }
+      ]
+    },
+    "backfill_av_shift_control": {
+      "arm": [
+        "backfill",
+        1.5,
+        1.0,
+        1.1,
+        true
+      ],
+      "total": {
+        "ref": 469,
+        "pred": 1178,
+        "pitch": 386,
+        "exact": 320,
+        "single_ref": 253,
+        "single_exact": 185,
+        "multi_ref": 216,
+        "multi_exact": 135,
+        "exact_frames": 233,
+        "frames": 344,
+        "pool": 4032
+      }
+    },
+    "backfill_audio_control": {
+      "arm": [
+        "backfill",
+        0.0,
+        0.0,
+        1.1,
+        true
+      ],
+      "total": {
+        "ref": 469,
+        "pred": 1178,
+        "pitch": 386,
+        "exact": 292,
+        "single_ref": 253,
+        "single_exact": 165,
+        "multi_ref": 216,
+        "multi_exact": 127,
+        "exact_frames": 206,
+        "frames": 344,
+        "pool": 4032
+      }
+    }
+  }
+}

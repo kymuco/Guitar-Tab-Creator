@@ -1,0 +1,112 @@
+{
+  "acoustic_G2": {
+    "ref": 13,
+    "valid": 13,
+    "pitch_candidate": 13,
+    "dominant_pitch": 13,
+    "frames": 7344,
+    "last_ref": 6847,
+    "first_ref": 400,
+    "qualified": true
+  },
+  "acoustic_D2": {
+    "ref": 13,
+    "valid": 13,
+    "pitch_candidate": 13,
+    "dominant_pitch": 13,
+    "frames": 6968,
+    "last_ref": 6431,
+    "first_ref": 302,
+    "qualified": true
+  },
+  "electric_A": {
+    "ref": 13,
+    "valid": 12,
+    "pitch_candidate": 1,
+    "dominant_pitch": 1,
+    "frames": 7152,
+    "last_ref": 7518,
+    "first_ref": 404,
+    "qualified": false
+  },
+  "electric_G2": {
+    "ref": 13,
+    "valid": 13,
+    "pitch_candidate": 13,
+    "dominant_pitch": 13,
+    "frames": 7176,
+    "last_ref": 6862,
+    "first_ref": 251,
+    "qualified": true
+  },
+  "acoustic_A": {
+    "ref": 13,
+    "valid": 13,
+    "pitch_candidate": 13,
+    "dominant_pitch": 13,
+    "frames": 6216,
+    "last_ref": 5767,
+    "first_ref": 707,
+    "qualified": true
+  },
+  "electric_G": {
+    "ref": 13,
+    "valid": 13,
+    "pitch_candidate": 13,
+    "dominant_pitch": 13,
+    "frames": 7584,
+    "last_ref": 7339,
+    "first_ref": 381,
+    "qualified": true
+  },
+  "acoustic_E": {
+    "ref": 13,
+    "valid": 13,
+    "pitch_candidate": 13,
+    "dominant_pitch": 13,
+    "frames": 6208,
+    "last_ref": 5522,
+    "first_ref": 864,
+    "qualified": true
+  },
+  "acoustic_D": {
+    "ref": 13,
+    "valid": 13,
+    "pitch_candidate": 13,
+    "dominant_pitch": 13,
+    "frames": 7296,
+    "last_ref": 6833,
+    "first_ref": 361,
+    "qualified": true
+  },
+  "acoustic_G": {
+    "ref": 13,
+    "valid": 13,
+    "pitch_candidate": 13,
+    "dominant_pitch": 13,
+    "frames": 7720,
+    "last_ref": 7200,
+    "first_ref": 346,
+    "qualified": true
+  },
+  "electric_E": {
+    "ref": 13,
+    "valid": 13,
+    "pitch_candidate": 13,
+    "dominant_pitch": 13,
+    "frames": 7008,
+    "last_ref": 6665,
+    "first_ref": 336,
+    "qualified": true
+  },
+  "acoustic_A2": {
+    "ref": 13,
+    "valid": 13,
+    "pitch_candidate": 13,
+    "dominant_pitch": 13,
+    "frames": 6096,
+    "last_ref": 5579,
+    "first_ref": 482,
+    "qualified": true
+  }
+}
